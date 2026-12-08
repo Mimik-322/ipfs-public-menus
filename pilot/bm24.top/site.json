@@ -35,8 +35,8 @@
     {
       "id": "bm24-pilot-test",
       "type": "link",
-      "label": "Тестовая кнопка",
-      "url": "https://example.org/"
+      "label": "Тестовая кнопка 111",
+      "url": "https://example.org/11111"
     }
   ],
   "footer": {
