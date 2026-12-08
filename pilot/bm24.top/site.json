@@ -11,8 +11,8 @@
   "title": {
     "text": "bm24.top",
     "font": "Inter",
-    "size": 30,
-    "color": "#ffffff",
+    "size": 43,
+    "color": "#0c86e4",
     "align": "center"
   },
   "subtitle": {
@@ -35,8 +35,8 @@
     {
       "id": "bm24-pilot-test",
       "type": "link",
-      "label": "Тестовая кнопка 111",
-      "url": "https://example.org/11111"
+      "label": "Test",
+      "url": "https://openai.com/"
     }
   ],
   "footer": {
