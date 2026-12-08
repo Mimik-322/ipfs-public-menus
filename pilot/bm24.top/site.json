@@ -36,7 +36,13 @@
       "id": "bm24-pilot-test",
       "type": "link",
       "label": "Test",
-      "url": "https://openai.com/"
+      "url": "https://google.com"
+    },
+    {
+      "id": "kpowskqr1fv",
+      "type": "link",
+      "label": "тест 2",
+      "url": "https://google.com"
     }
   ],
   "footer": {
