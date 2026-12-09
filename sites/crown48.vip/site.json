@@ -9,7 +9,7 @@
     "color": "#ffffff"
   },
   "title": {
-    "text": "crown48.vip",
+    "text": "CROWN - SHOP",
     "font": "Inter",
     "size": 30,
     "color": "#ffffff",
@@ -31,7 +31,76 @@
     "border": "",
     "radius": 14
   },
-  "buttons": [],
+  "buttons": [
+    {
+      "id": "b0q1w6dn2zl",
+      "type": "modal",
+      "label": "КОНТАКТЫ СПБ",
+      "title": "",
+      "buttons": [
+        {
+          "id": "zmjsv9sh9ax",
+          "type": "link",
+          "label": "ОПЕРАТОР ",
+          "url": "https://telegram.me/crwn247spb"
+        },
+        {
+          "id": "npb83ah3fi2",
+          "type": "link",
+          "label": "ОПТОВЫЕ ПРОДАЖИ ",
+          "url": "https://telegram.me/crwn247spb"
+        },
+        {
+          "id": "biea0fpxlsg",
+          "type": "link",
+          "label": "ТЕХ ",
+          "url": "https://telegram.me/suppspb1"
+        },
+        {
+          "id": "kspe2m4oxsv",
+          "type": "link",
+          "label": "БОТ 1 ",
+          "url": "https://t.me/Rembo_friend_bot"
+        },
+        {
+          "id": "mowg1usx3ka",
+          "type": "link",
+          "label": "БОТ 2 ",
+          "url": "https://t.me/Jack_bonifaciu_bot"
+        },
+        {
+          "id": "gdj2x9rv8j0",
+          "type": "link",
+          "label": "РАБОТА ",
+          "url": "https://t.me/crownshop"
+        },
+        {
+          "id": "prk0kbhgdvl",
+          "type": "link",
+          "label": "ЛИСТОВКИ ",
+          "url": "https://t.me/koronawork"
+        },
+        {
+          "id": "7xua49ssjmj",
+          "type": "link",
+          "label": "НАШИ АКЦИИ ",
+          "url": "https://telegra.ph/AKCII-CROWN-06-10"
+        },
+        {
+          "id": "cebpz16wpp2",
+          "type": "link",
+          "label": "ОПЕРАТОР ELEMENT ",
+          "url": "https://matrix.to/#/@crownspboperator:matrix.org"
+        },
+        {
+          "id": "lojjg4nwydk",
+          "type": "link",
+          "label": "ТЕХ ELEMENT ",
+          "url": "https://matrix.to/#/@crown_spb:matrix.org"
+        }
+      ]
+    }
+  ],
   "footer": {
     "enabled": false,
     "text": "",
