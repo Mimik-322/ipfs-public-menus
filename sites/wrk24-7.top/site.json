@@ -31,7 +31,14 @@
     "border": "",
     "radius": 14
   },
-  "buttons": [],
+  "buttons": [
+    {
+      "id": "rrsallw9yge",
+      "type": "link",
+      "label": "РАБОТА МСК",
+      "url": "https://t.me/murshop"
+    }
+  ],
   "footer": {
     "enabled": false,
     "text": "",
