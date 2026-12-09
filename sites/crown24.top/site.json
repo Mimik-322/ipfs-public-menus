@@ -9,7 +9,7 @@
     "color": "#ffffff"
   },
   "title": {
-    "text": "crown24.top",
+    "text": "CROWN - SHOP",
     "font": "Inter",
     "size": 30,
     "color": "#ffffff",
@@ -31,7 +31,82 @@
     "border": "",
     "radius": 14
   },
-  "buttons": [],
+  "buttons": [
+    {
+      "id": "h2t701ecet7",
+      "type": "modal",
+      "label": "КОНТАКТЫ МСК",
+      "title": "",
+      "buttons": [
+        {
+          "id": "suguxpmtrun",
+          "type": "link",
+          "label": "ОПЕРАТОР МСК",
+          "url": "https://telegram.me/C_R_555"
+        },
+        {
+          "id": "sdorqmhly5z",
+          "type": "link",
+          "label": "ОПТОВЫЕ ПРОДАЖИ МСК",
+          "url": "https://telegram.me/C_R_555"
+        },
+        {
+          "id": "o3jwqtkw3b6",
+          "type": "link",
+          "label": "ТЕХ.ПОДДЕРЖКА МСК",
+          "url": "https://telegram.me/CR_q5284_suppp"
+        },
+        {
+          "id": "lbp9s6jz8vm",
+          "type": "link",
+          "label": "БОТ 1 (ОПЛАТА НА КАРТУ/СБП",
+          "url": "https://telegram.me/chipii_chipii_bot"
+        },
+        {
+          "id": "u3keam6deiv",
+          "type": "link",
+          "label": "БОТ 2 (ОПЛАТА НА КАРТУ/СБП)",
+          "url": "https://telegram.me/Avgustina_cr_Bot"
+        },
+        {
+          "id": "b8nadh24llz",
+          "type": "link",
+          "label": "РАБОТА МСК",
+          "url": "https://telegram.me/crownshop"
+        },
+        {
+          "id": "iw4h8xawq79",
+          "type": "link",
+          "label": "РАБОТА ЛИСТОВКИ",
+          "url": "https://telegram.me/crownshop"
+        },
+        {
+          "id": "y71hx2dyvcg",
+          "type": "link",
+          "label": "НАШИ АКЦИИ",
+          "url": "https://telegra.ph/-02-22-27100"
+        }
+      ]
+    },
+    {
+      "id": "bf3iwdz81dk",
+      "type": "link",
+      "label": "ELLEMENT МЕСЕНДЖЕР МОСКВА : ЖМИ ДЛЯ ПЕРЕХОДА",
+      "url": "https://matrix.to/#/@crownshopoperator:matrix.org"
+    },
+    {
+      "id": "my5til967g3",
+      "type": "link",
+      "label": "ELLEMENT ОПЕРАТОР ПИТЕР : ЖМИ ДЛЯ ПЕРЕХОДА",
+      "url": "https://matrix.to/#/@crownspboperator:matrix.org"
+    },
+    {
+      "id": "905vkph5jhg",
+      "type": "link",
+      "label": "ELLEMENT ТЕХПОДДЕРЖКА : ЖМИ ДЛЯ ПЕРЕХОДА",
+      "url": "https://matrix.to/#/@crown_supp:matrix.org"
+    }
+  ],
   "footer": {
     "enabled": false,
     "text": "",
