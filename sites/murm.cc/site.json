@@ -34,9 +34,71 @@
   "buttons": [
     {
       "id": "95ukpm4g30d",
-      "type": "link",
-      "label": "Оператор ",
-      "url": ""
+      "type": "modal",
+      "label": "Контакты МСК",
+      "title": "",
+      "buttons": [
+        {
+          "id": "8nx5mgdh4cm",
+          "type": "link",
+          "label": "Оператор МСК",
+          "url": "https://telegram.me/topM_MBro137"
+        },
+        {
+          "id": "57wi9pdvzrn",
+          "type": "link",
+          "label": "Тех. Поддержка",
+          "url": "https://telegram.me/Myr_supp11"
+        },
+        {
+          "id": "faycc8q2614",
+          "type": "link",
+          "label": "Бот-1",
+          "url": "https://t.me/MaksWIN827_bot"
+        },
+        {
+          "id": "bqgui8ulayw",
+          "type": "link",
+          "label": "Бот-2",
+          "url": "https://t.me/Marcus_wew_Bot"
+        },
+        {
+          "id": "w39kz7a2hkv",
+          "type": "link",
+          "label": "Бот-3",
+          "url": "https://t.me/New7099666bot_bot"
+        },
+        {
+          "id": "ofuqu7sbqrg",
+          "type": "link",
+          "label": "Трудоустройство ",
+          "url": "https://24-wrk.vip/"
+        },
+        {
+          "id": "71lbr22jx1u",
+          "type": "link",
+          "label": "Работа листовщиком",
+          "url": "https://telegram.me/murshop"
+        },
+        {
+          "id": "v7d8bdc3ylp",
+          "type": "link",
+          "label": "Оператор Продаж Element",
+          "url": "https://matrix.to/#/@murshopoperator:matrix.org"
+        },
+        {
+          "id": "e05ejuc63lc",
+          "type": "link",
+          "label": "Тех. Поддержка Element",
+          "url": "https://matrix.to/#/@supp_bro:matrix.org"
+        },
+        {
+          "id": "7zuuk9wg84b",
+          "type": "link",
+          "label": "Акции Магазина ",
+          "url": "https://telegra.ph/Akcii-MSK-11-27"
+        }
+      ]
     }
   ],
   "footer": {
