@@ -9,8 +9,8 @@
     "color": "#ffffff"
   },
   "title": {
-    "text": "crn24.vip",
-    "font": "Inter",
+    "text": "Некислый Плющ",
+    "font": "Roboto",
     "size": 30,
     "color": "#ffffff",
     "align": "center"
@@ -31,7 +31,14 @@
     "border": "",
     "radius": 14
   },
-  "buttons": [],
+  "buttons": [
+    {
+      "id": "op0aoyv4zim",
+      "type": "link",
+      "label": "ОПЕРАТОР",
+      "url": ""
+    }
+  ],
   "footer": {
     "enabled": false,
     "text": "",
