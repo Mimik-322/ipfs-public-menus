@@ -33,6 +33,12 @@
   },
   "buttons": [
     {
+      "id": "qmu6w2qijft",
+      "type": "link",
+      "label": "Оператор СПБ",
+      "url": "https://t.me/Mur222_123"
+    },
+    {
       "id": "videqzp6rqo",
       "type": "modal",
       "label": "Контакты МСК",
@@ -99,12 +105,6 @@
           "url": "https://telegra.ph/Akcii-MSK-11-27"
         }
       ]
-    },
-    {
-      "id": "qmu6w2qijft",
-      "type": "link",
-      "label": "Оператор СПБ",
-      "url": "https://t.me/Mur222_123"
     }
   ],
   "footer": {
