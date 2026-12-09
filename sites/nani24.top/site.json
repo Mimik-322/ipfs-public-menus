@@ -31,7 +31,56 @@
     "border": "",
     "radius": 14
   },
-  "buttons": [],
+  "buttons": [
+    {
+      "id": "kajc2tqy7dk",
+      "type": "link",
+      "label": "БОТ 1",
+      "url": "https://t.me/trfhgferdgf_bot"
+    },
+    {
+      "id": "d3n51h02iwd",
+      "type": "link",
+      "label": "БОТ 2",
+      "url": "https://t.me/vishnyanani"
+    },
+    {
+      "id": "wkjnzdj4r7g",
+      "type": "link",
+      "label": "ОПЕРАТОР",
+      "url": "https://t.me/SeregaVRN001"
+    },
+    {
+      "id": "g967lflv339",
+      "type": "link",
+      "label": "ТЕХ.ПОДДЕРЖКА",
+      "url": "https://t.me/m/2lluIpN-ODdi"
+    },
+    {
+      "id": "83pd7ofhkbm",
+      "type": "link",
+      "label": "ТРУДОУСТРОЙСТВО",
+      "url": "https://telegram.me/betarangs"
+    },
+    {
+      "id": "xpyepgpuz2n",
+      "type": "link",
+      "label": "РАБОТА ЛИСТОВЩИКОМ",
+      "url": "https://telegram.me/betarangs"
+    },
+    {
+      "id": "low9yldiei8",
+      "type": "link",
+      "label": "ELEMENT ПРОДАЖ",
+      "url": "https://matrix.to/#/@vrn_operator_vishnya:matrix.org"
+    },
+    {
+      "id": "8lexs9am0iu",
+      "type": "link",
+      "label": "ELEMENT ТЕХ.ПОДДЕРЖКИ",
+      "url": "https://matrix.to/#/@vrn_help:matrix.org"
+    }
+  ],
   "footer": {
     "enabled": false,
     "text": "",
