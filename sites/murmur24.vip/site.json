@@ -9,16 +9,16 @@
     "color": "#ffffff"
   },
   "title": {
-    "text": "murmur24.vip",
-    "font": "Inter",
+    "text": "ДОБРО ПОЖАЛОВАТЬ В МАГАЗИН КАЧЕСТВА",
+    "font": "Montserrat",
     "size": 30,
     "color": "#ffffff",
     "align": "center"
   },
   "subtitle": {
-    "enabled": false,
-    "text": "",
-    "font": "Inter",
+    "enabled": true,
+    "text": "СОХРАНИТЕ НАШ САЙТ ЧТОБЫ НИКОГДА НЕ ПОТЕРЯТЬ КОНТАКТЫ МАГАЗИНА И НЕ ОПЛАТИТЬ МОШЕННИКАМ",
+    "font": "Montserrat",
     "size": 16,
     "color": "#aab0bf",
     "align": "center"
