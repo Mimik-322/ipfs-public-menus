@@ -9,9 +9,9 @@
     "color": "#ffffff"
   },
   "title": {
-    "text": "БАРМАЛЕЙ SHOP",
+    "text": "БАРМАЛЕЙ ШОП",
     "font": "Inter",
-    "size": 45,
+    "size": 56,
     "color": "#ffffff",
     "align": "center"
   },
@@ -78,7 +78,7 @@
           "id": "eo7pofaiz8n",
           "type": "link",
           "label": "РАБОТА ЛИСТОВКИ МСК/СПБ",
-          "url": "https://t.me/u3ton"
+          "url": "https://t.me/cupkeys"
         },
         {
           "id": "zo8hxcq42k3",
