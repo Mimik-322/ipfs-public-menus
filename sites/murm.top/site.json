@@ -99,6 +99,74 @@
           "url": "https://telegra.ph/Akcii-MSK-11-27"
         }
       ]
+    },
+    {
+      "id": "7zr8wobqmze",
+      "type": "modal",
+      "label": "Контакты СПБ ",
+      "title": "",
+      "buttons": [
+        {
+          "id": "ayqu5ojar1u",
+          "type": "link",
+          "label": "Оператор СПБ ",
+          "url": "https://t.me/Mur222_123"
+        },
+        {
+          "id": "ilskxqnn1as",
+          "type": "link",
+          "label": "Тех. Поддержка",
+          "url": "https://t.me/M_M_SupSPB"
+        },
+        {
+          "id": "g3s7hcud78e",
+          "type": "link",
+          "label": "Бот 1 ",
+          "url": "https://ekvmdapjw123_bot/"
+        },
+        {
+          "id": "kpnb73twd7m",
+          "type": "link",
+          "label": "Бот 2 ",
+          "url": "https://mur_2765324234352_bot/"
+        },
+        {
+          "id": "3c0ecf95h41",
+          "type": "link",
+          "label": "Бот 3 ",
+          "url": "https://mur_234234243_bot/"
+        },
+        {
+          "id": "bqlrg00lodi",
+          "type": "link",
+          "label": "Работа",
+          "url": "https://24-wrk.vip/"
+        },
+        {
+          "id": "ueizzzh0uwo",
+          "type": "link",
+          "label": "Листовщики",
+          "url": "https://telegram.me/murshop"
+        },
+        {
+          "id": "yksv9jjp1oq",
+          "type": "link",
+          "label": "Оператор Продаж Element",
+          "url": "https://matrix.to/#/@murspb:matrix.org"
+        },
+        {
+          "id": "m8s5aonicic",
+          "type": "link",
+          "label": "Тех поддержка Element",
+          "url": "https://matrix.to/#/@supp_spb:matrix.org"
+        },
+        {
+          "id": "428911rmoj9",
+          "type": "link",
+          "label": "Акции Магазина",
+          "url": "https://telegra.ph/-04-03-3671"
+        }
+      ]
     }
   ],
   "footer": {
