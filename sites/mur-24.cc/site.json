@@ -91,6 +91,20 @@
       "type": "link",
       "label": "Акции Магазина ",
       "url": "https://telegra.ph/Akcii-MSK-11-27"
+    },
+    {
+      "id": "qpqh2jbqjbp",
+      "type": "modal",
+      "label": "Контакты МСК",
+      "title": "",
+      "buttons": [
+        {
+          "id": "tcej82j3uhk",
+          "type": "link",
+          "label": "Оператор МСК",
+          "url": "https://telegram.me/topM_MBro137"
+        }
+      ]
     }
   ],
   "footer": {
