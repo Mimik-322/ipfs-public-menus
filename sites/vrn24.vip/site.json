@@ -9,9 +9,9 @@
     "color": "#ffffff"
   },
   "title": {
-    "text": "vrn24.vip",
+    "text": "🍒 Nani Shop 🍒",
     "font": "Inter",
-    "size": 30,
+    "size": 45,
     "color": "#ffffff",
     "align": "center"
   },
@@ -31,7 +31,56 @@
     "border": "",
     "radius": 14
   },
-  "buttons": [],
+  "buttons": [
+    {
+      "id": "y48fu5i2b8z",
+      "type": "link",
+      "label": "БОТ 1 ",
+      "url": "https://t.me/trfhgferdgf_bot"
+    },
+    {
+      "id": "vhqrrfcnhpu",
+      "type": "link",
+      "label": "БОТ 2 ",
+      "url": "https://t.me/vishnyanani"
+    },
+    {
+      "id": "geajtov6o31",
+      "type": "link",
+      "label": "ОПЕРАТОР",
+      "url": "https://t.me/SeregaVRN001"
+    },
+    {
+      "id": "0k5fgmh9ty5",
+      "type": "link",
+      "label": "ТЕХ.ПОДДЕРЖКА",
+      "url": "https://t.me/m/2lluIpN-ODdi"
+    },
+    {
+      "id": "ottfrgaj0k4",
+      "type": "link",
+      "label": "ТРУДОУСТРОЙСТВО",
+      "url": "https://telegram.me/betarangs"
+    },
+    {
+      "id": "r8qqmcm4644",
+      "type": "link",
+      "label": "РАБОТА ЛИСТОВЩИКОВ",
+      "url": "https://telegram.me/betarangs"
+    },
+    {
+      "id": "aj796tu2bmq",
+      "type": "link",
+      "label": "ELEMENT ПРОДАЖ",
+      "url": "https://matrix.to/#/@vrn_operator_vishnya:matrix.org"
+    },
+    {
+      "id": "szq0g61cijt",
+      "type": "link",
+      "label": "ELEMENT  ТЕХ.ПОДДЕРЖКИ",
+      "url": "https://matrix.to/#/@vrn_help:matrix.org"
+    }
+  ],
   "footer": {
     "enabled": false,
     "text": "",
