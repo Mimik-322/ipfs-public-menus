@@ -10,7 +10,7 @@
   },
   "title": {
     "text": "Crown-Shop",
-    "font": "Open Sans",
+    "font": "system",
     "size": 72,
     "color": "#ffffff",
     "align": "center"
