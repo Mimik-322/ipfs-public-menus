@@ -89,27 +89,9 @@
       ]
     },
     {
-      "id": "brvltvirfrm",
-      "type": "link",
-      "label": "ELLEMENT МЕСЕНДЖЕР МОСКВА : ЖМИ ДЛЯ ПЕРЕХОДА",
-      "url": "https://matrix.to/#/@crownshopoperator:matrix.org"
-    },
-    {
-      "id": "o8w39jmmoo0",
-      "type": "link",
-      "label": "ELLEMENT ОПЕРАТОР ПИТЕР : ЖМИ ДЛЯ ПЕРЕХОДА",
-      "url": "https://matrix.to/#/@crownspboperator:matrix.org"
-    },
-    {
-      "id": "ixjn8231wln",
-      "type": "link",
-      "label": "ELLEMENT ТЕХПОДДЕРЖКА : ЖМИ ДЛЯ ПЕРЕХОДА",
-      "url": "https://matrix.to/#/@crown_supp:matrix.org"
-    },
-    {
       "id": "7dd44jdl735",
       "type": "modal",
-      "label": "КОНТАКТЫ ПИТЕР",
+      "label": "КОНТАКТЫ СПБ",
       "title": "",
       "buttons": [
         {
@@ -173,6 +155,24 @@
           "url": "https://matrix.to/#/@crown_spb:matrix.org"
         }
       ]
+    },
+    {
+      "id": "brvltvirfrm",
+      "type": "link",
+      "label": "ELLEMENT МЕСЕНДЖЕР МОСКВА : ЖМИ ДЛЯ ПЕРЕХОДА",
+      "url": "https://matrix.to/#/@crownshopoperator:matrix.org"
+    },
+    {
+      "id": "o8w39jmmoo0",
+      "type": "link",
+      "label": "ELLEMENT ОПЕРАТОР ПИТЕР : ЖМИ ДЛЯ ПЕРЕХОДА",
+      "url": "https://matrix.to/#/@crownspboperator:matrix.org"
+    },
+    {
+      "id": "ixjn8231wln",
+      "type": "link",
+      "label": "ELLEMENT ТЕХПОДДЕРЖКА : ЖМИ ДЛЯ ПЕРЕХОДА",
+      "url": "https://matrix.to/#/@crown_supp:matrix.org"
     }
   ],
   "footer": {
