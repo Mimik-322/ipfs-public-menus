@@ -34,9 +34,17 @@
   "buttons": [
     {
       "id": "qmu6w2qijft",
-      "type": "link",
-      "label": "Оператор СПБ",
-      "url": "https://t.me/Mur222_123"
+      "type": "modal",
+      "label": "Контакты СПБ",
+      "title": "",
+      "buttons": [
+        {
+          "id": "s8b0r2bgc32",
+          "type": "link",
+          "label": "Оператор СПБ",
+          "url": ""
+        }
+      ]
     },
     {
       "id": "videqzp6rqo",
