@@ -35,25 +35,25 @@
     {
       "id": "cel2n3111hc",
       "type": "modal",
-      "label": "ВСЕ КОНТАКТЫ ",
+      "label": "КОНТАКТЫ МСК/СПБ",
       "title": "",
       "buttons": [
         {
           "id": "gz2bci6yclt",
           "type": "link",
-          "label": "ОПЕРАТОР ",
+          "label": "ОПЕРАТОР МСК/СПБ",
           "url": "https://t.me/Barm_BRMMSK"
         },
         {
           "id": "x7mj0u7ofpd",
           "type": "link",
-          "label": "ОПТОВЫЕ ПРОДАЖИ ",
+          "label": "ОПТОВЫЕ ПРОДАЖИ МСК/СПБ",
           "url": "https://t.me/Barm_BRMMSK"
         },
         {
           "id": "0cnx1lyvie5",
           "type": "link",
-          "label": "ТЕХ.ПОДДЕРЖКА ",
+          "label": "ТЕХ.ПОДДЕРЖКА МСК/СПБ",
           "url": "https://t.me/Aybolit_6996"
         },
         {
@@ -71,19 +71,19 @@
         {
           "id": "imaq0pdmvy4",
           "type": "link",
-          "label": "РАБОТА ",
+          "label": "РАБОТА МСК/СПБ",
           "url": "https://t.me/u3ton"
         },
         {
           "id": "eo7pofaiz8n",
           "type": "link",
-          "label": "РАБОТА ЛИСТОВКИ",
+          "label": "РАБОТА ЛИСТОВКИ МСК/СПБ",
           "url": "https://t.me/u3ton"
         },
         {
           "id": "zo8hxcq42k3",
           "type": "link",
-          "label": "НАШИ АКЦИИ",
+          "label": "НАШИ АКЦИИ МСК/СПБ",
           "url": "https://telegra.ph/Akcii-Barmalej-07-01"
         }
       ]
