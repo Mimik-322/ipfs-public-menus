@@ -11,8 +11,8 @@
   "title": {
     "text": "ДОБРО ПОЖАЛОВАТЬ В МАГАЗИН КАЧЕСТВА",
     "font": "Montserrat",
-    "size": 30,
-    "color": "#ffffff",
+    "size": 23,
+    "color": "#febc41",
     "align": "center"
   },
   "subtitle": {
