@@ -27,8 +27,8 @@
     "font": "Inter",
     "size": 16,
     "color": "#ffffff",
-    "background": "#272c3a",
-    "border": "",
+    "background": "#000000",
+    "border": "#ffffff",
     "radius": 14
   },
   "buttons": [
