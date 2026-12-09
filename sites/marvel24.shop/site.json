@@ -28,7 +28,7 @@
     "size": 16,
     "color": "#ffffff",
     "background": "#272c3a",
-    "border": "#ffffff",
+    "border": "",
     "radius": 12
   },
   "buttons": [
