@@ -11,7 +11,7 @@
   "title": {
     "text": "ДОБРО ПОЖАЛОВАТЬ В МАГАЗИН КАЧЕСТВА",
     "font": "Montserrat",
-    "size": 23,
+    "size": 22,
     "color": "#febc41",
     "align": "center"
   },
@@ -19,7 +19,7 @@
     "enabled": true,
     "text": "СОХРАНИТЕ НАШ САЙТ ЧТОБЫ НИКОГДА НЕ ПОТЕРЯТЬ КОНТАКТЫ МАГАЗИНА И НЕ ОПЛАТИТЬ МОШЕННИКАМ",
     "font": "Montserrat",
-    "size": 16,
+    "size": 18,
     "color": "#aab0bf",
     "align": "center"
   },
