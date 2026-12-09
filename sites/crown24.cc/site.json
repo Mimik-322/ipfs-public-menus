@@ -35,7 +35,7 @@
     {
       "id": "2t2xwjmmmg3",
       "type": "modal",
-      "label": "",
+      "label": "КОНТАКТЫ МСК",
       "title": "КОНТАКТЫ МСК",
       "buttons": [
         {
@@ -85,6 +85,74 @@
           "type": "link",
           "label": "НАШИ АКЦИИ",
           "url": "https://telegra.ph/-02-22-27100"
+        }
+      ]
+    },
+    {
+      "id": "f6njs8xbykk",
+      "type": "modal",
+      "label": "КОНТАКТЫ СПБ",
+      "title": "",
+      "buttons": [
+        {
+          "id": "ukwka08ao7q",
+          "type": "link",
+          "label": "ОПЕРАТОР ",
+          "url": "https://telegram.me/crwn247spb"
+        },
+        {
+          "id": "1zqog3152pi",
+          "type": "link",
+          "label": "ОПТОВЫЕ ПРОДАЖИ ",
+          "url": "https://telegram.me/crwn247spb"
+        },
+        {
+          "id": "qow0ck9ua39",
+          "type": "link",
+          "label": "ТЕХ ",
+          "url": "https://telegram.me/suppspb1"
+        },
+        {
+          "id": "q1x62kc6hbw",
+          "type": "link",
+          "label": "БОТ 1 ",
+          "url": "https://t.me/Rembo_friend_bot"
+        },
+        {
+          "id": "yrzw2p4msxz",
+          "type": "link",
+          "label": "БОТ 2 ",
+          "url": "https://t.me/Jack_bonifaciu_bot"
+        },
+        {
+          "id": "tch8yt0kz6i",
+          "type": "link",
+          "label": "РАБОТА ",
+          "url": "https://t.me/crownshop"
+        },
+        {
+          "id": "96010nvl4lf",
+          "type": "link",
+          "label": "ЛИСТОВКИ ",
+          "url": "https://t.me/koronawork"
+        },
+        {
+          "id": "iw2w4u7jb8b",
+          "type": "link",
+          "label": "НАШИ АКЦИИ ",
+          "url": "https://telegra.ph/AKCII-CROWN-06-10"
+        },
+        {
+          "id": "19yjstsjgyt",
+          "type": "link",
+          "label": "ОПЕРАТОР ELEMENT ",
+          "url": "https://matrix.to/#/@crownspboperator:matrix.org"
+        },
+        {
+          "id": "8o0wwiuirqs",
+          "type": "link",
+          "label": "ТЕХ ELEMENT ",
+          "url": "https://matrix.to/#/@crown_spb:matrix.org"
         }
       ]
     },
