@@ -89,6 +89,74 @@
       ]
     },
     {
+      "id": "ax2u8a35883",
+      "type": "modal",
+      "label": "КОНТАКТЫ СПБ",
+      "title": "",
+      "buttons": [
+        {
+          "id": "xu6wz9t1nxd",
+          "type": "link",
+          "label": "ОПЕРАТОР ",
+          "url": "https://telegram.me/crwn247spb"
+        },
+        {
+          "id": "893ux1dn4w1",
+          "type": "link",
+          "label": "ОПТОВЫЕ ПРОДАЖИ",
+          "url": "https://telegram.me/crwn247spb"
+        },
+        {
+          "id": "ksvxungsjz3",
+          "type": "link",
+          "label": "ТЕХ",
+          "url": "https://telegram.me/suppspb1"
+        },
+        {
+          "id": "hq9d5r3yssp",
+          "type": "link",
+          "label": "БОТ 1",
+          "url": "https://t.me/Rembo_friend_bot"
+        },
+        {
+          "id": "0hfor00w0eb",
+          "type": "link",
+          "label": "БОТ 2",
+          "url": "https://t.me/Jack_bonifaciu_bot"
+        },
+        {
+          "id": "i199hmfocdt",
+          "type": "link",
+          "label": "РАБОТА",
+          "url": "https://crown247.vip/"
+        },
+        {
+          "id": "5fa2rx2gniq",
+          "type": "link",
+          "label": "ЛИСТОВКИ",
+          "url": "https://t.me/koronawork"
+        },
+        {
+          "id": "fuv0r4bk1bz",
+          "type": "link",
+          "label": "НАШИ АКЦИИ",
+          "url": "https://telegra.ph/AKCII-CROWN-06-10"
+        },
+        {
+          "id": "v5u15v1ya6y",
+          "type": "link",
+          "label": "ОПЕРАТОР ELEMENT",
+          "url": "https://matrix.to/#/@crownspboperator:matrix.org"
+        },
+        {
+          "id": "vqwo9xlqt2l",
+          "type": "link",
+          "label": "ТЕХ ELEMENT",
+          "url": "https://matrix.to/#/@crown_spb:matrix.org"
+        }
+      ]
+    },
+    {
       "id": "o7991nxou61",
       "type": "link",
       "label": "ELLEMENT МЕСЕНДЖЕР МОСКВА : ЖМИ ДЛЯ ПЕРЕХОДА",
