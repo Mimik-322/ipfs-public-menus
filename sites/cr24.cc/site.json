@@ -9,14 +9,14 @@
     "color": "#ffffff"
   },
   "title": {
-    "text": "cr24.cc",
-    "font": "Inter",
-    "size": 30,
+    "text": "Crown-Shop",
+    "font": "Open Sans",
+    "size": 72,
     "color": "#ffffff",
     "align": "center"
   },
   "subtitle": {
-    "enabled": false,
+    "enabled": true,
     "text": "",
     "font": "Inter",
     "size": 16,
@@ -31,7 +31,48 @@
     "border": "",
     "radius": 14
   },
-  "buttons": [],
+  "buttons": [
+    {
+      "id": "3cc1ysabeg9",
+      "type": "modal",
+      "label": "КОНТАКТЫ МСК",
+      "title": "КОНТАКТЫ МСК",
+      "buttons": []
+    },
+    {
+      "id": "4j2ug2cavfp",
+      "type": "modal",
+      "label": "КОНТАКТЫ СПБ",
+      "title": "",
+      "buttons": []
+    },
+    {
+      "id": "6t2cxatkbqa",
+      "type": "modal",
+      "label": "ELLEMENT МЕСЕНДЖЕР МОСКВА : ЖМИ ДЛЯ ПЕРЕХОДА",
+      "title": "",
+      "buttons": [
+        {
+          "id": "uny6b66dsp6",
+          "type": "link",
+          "label": "",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ucgpzhj85fx",
+      "type": "link",
+      "label": "ELLEMENT ОПЕРАТОР ПИТЕР : ЖМИ ДЛЯ ПЕРЕХОДА",
+      "url": ""
+    },
+    {
+      "id": "6zpatlplmzw",
+      "type": "link",
+      "label": "ELLEMENT ТЕХПОДДЕРЖКА : ЖМИ ДЛЯ ПЕРЕХОДА",
+      "url": ""
+    }
+  ],
   "footer": {
     "enabled": false,
     "text": "",
