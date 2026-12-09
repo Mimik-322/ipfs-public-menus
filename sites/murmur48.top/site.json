@@ -33,20 +33,6 @@
   },
   "buttons": [
     {
-      "id": "qmu6w2qijft",
-      "type": "modal",
-      "label": "Контакты СПБ",
-      "title": "",
-      "buttons": [
-        {
-          "id": "s8b0r2bgc32",
-          "type": "link",
-          "label": "Оператор СПБ",
-          "url": ""
-        }
-      ]
-    },
-    {
       "id": "videqzp6rqo",
       "type": "modal",
       "label": "Контакты МСК",
@@ -111,6 +97,20 @@
           "type": "link",
           "label": "Акции Магазина",
           "url": "https://telegra.ph/Akcii-MSK-11-27"
+        }
+      ]
+    },
+    {
+      "id": "qmu6w2qijft",
+      "type": "modal",
+      "label": "Контакты СПБ",
+      "title": "",
+      "buttons": [
+        {
+          "id": "s8b0r2bgc32",
+          "type": "link",
+          "label": "Оператор СПБ",
+          "url": ""
         }
       ]
     }
