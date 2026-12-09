@@ -31,7 +31,14 @@
     "border": "",
     "radius": 14
   },
-  "buttons": [],
+  "buttons": [
+    {
+      "id": "95ukpm4g30d",
+      "type": "link",
+      "label": "Оператор ",
+      "url": ""
+    }
+  ],
   "footer": {
     "enabled": false,
     "text": "",
