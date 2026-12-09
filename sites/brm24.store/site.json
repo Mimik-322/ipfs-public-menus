@@ -9,7 +9,7 @@
     "color": "#ffffff"
   },
   "title": {
-    "text": "brm24.store",
+    "text": "БАРМАЛЕЙ ",
     "font": "Inter",
     "size": 30,
     "color": "#ffffff",
@@ -31,7 +31,64 @@
     "border": "",
     "radius": 14
   },
-  "buttons": [],
+  "buttons": [
+    {
+      "id": "cel2n3111hc",
+      "type": "modal",
+      "label": "КОНТАКТЫ МСК",
+      "title": "",
+      "buttons": [
+        {
+          "id": "gz2bci6yclt",
+          "type": "link",
+          "label": "ОПЕРАТОР МСК",
+          "url": "https://t.me/Barm_BRMMSK"
+        },
+        {
+          "id": "x7mj0u7ofpd",
+          "type": "link",
+          "label": "ОПТОВЫЕ ПРОДАЖИ МСК",
+          "url": "https://t.me/Barm_BRMMSK"
+        },
+        {
+          "id": "0cnx1lyvie5",
+          "type": "link",
+          "label": "ТЕХ.ПОДДЕРЖКА МСК",
+          "url": "https://t.me/Aybolit_6996"
+        },
+        {
+          "id": "dksibhetm4v",
+          "type": "link",
+          "label": "БОТ 1 (ОПЛАТА НА КАРТУ/СБП)",
+          "url": "https://t.me/gloriya1_bot"
+        },
+        {
+          "id": "pfgwuzf0qq5",
+          "type": "link",
+          "label": "БОТ 2 (ОПЛАТА НА КАРТУ/СБП)",
+          "url": "https://t.me/Barma3good_bot"
+        },
+        {
+          "id": "imaq0pdmvy4",
+          "type": "link",
+          "label": "РАБОТА МСК",
+          "url": "https://t.me/u3ton"
+        },
+        {
+          "id": "eo7pofaiz8n",
+          "type": "link",
+          "label": "РАБОТА ЛИСТОВКИ",
+          "url": "https://t.me/u3ton"
+        },
+        {
+          "id": "zo8hxcq42k3",
+          "type": "link",
+          "label": "НАШИ АКЦИИ",
+          "url": "https://telegra.ph/Akcii-Barmalej-07-01"
+        }
+      ]
+    }
+  ],
   "footer": {
     "enabled": false,
     "text": "",
