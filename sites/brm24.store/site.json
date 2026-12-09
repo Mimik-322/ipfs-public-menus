@@ -28,7 +28,7 @@
     "size": 16,
     "color": "#ffffff",
     "background": "#272c3a",
-    "border": "",
+    "border": "#55554774",
     "radius": 14
   },
   "buttons": [
@@ -87,6 +87,18 @@
           "url": "https://telegra.ph/Akcii-Barmalej-07-01"
         }
       ]
+    },
+    {
+      "id": "dt5qi9wxmmh",
+      "type": "link",
+      "label": "ОПЕРАТОР ELEMENT",
+      "url": "https://matrix.to/#/@barma_barmaley:matrix.org"
+    },
+    {
+      "id": "bnklmvd00de",
+      "type": "link",
+      "label": "ТЕХПОДДЕРЖКА ELEMENT",
+      "url": "https://matrix.to/#/@aibolit_msk:matrix.org"
     }
   ],
   "footer": {
