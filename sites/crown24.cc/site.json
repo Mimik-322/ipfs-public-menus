@@ -9,7 +9,7 @@
     "color": "#ffffff"
   },
   "title": {
-    "text": "crown24.cc",
+    "text": "CROWN - SHOP",
     "font": "Inter",
     "size": 30,
     "color": "#ffffff",
@@ -31,7 +31,64 @@
     "border": "",
     "radius": 14
   },
-  "buttons": [],
+  "buttons": [
+    {
+      "id": "2t2xwjmmmg3",
+      "type": "modal",
+      "label": "",
+      "title": "КОНТАКТЫ МСК",
+      "buttons": [
+        {
+          "id": "1wafhp7a6w7",
+          "type": "link",
+          "label": "ОПЕРАТОР МСК",
+          "url": "https://telegram.me/C_R_555"
+        },
+        {
+          "id": "pr917rkxdeh",
+          "type": "link",
+          "label": "ОПТОВЫЕ ПРОДАЖИ МСК",
+          "url": "https://telegram.me/C_R_555"
+        },
+        {
+          "id": "qlakfp5kku2",
+          "type": "link",
+          "label": "ТЕХ.ПОДДЕРЖКА МСК",
+          "url": "https://telegram.me/CR_q5284_suppp"
+        },
+        {
+          "id": "w1kef7nms0f",
+          "type": "link",
+          "label": "БОТ 1 (ОПЛАТА НА КАРТУ/СБП)",
+          "url": "https://telegram.me/chipii_chipii_bot"
+        },
+        {
+          "id": "try2izmzimr",
+          "type": "link",
+          "label": "БОТ 2 (ОПЛАТА НА КАРТУ/СБП)",
+          "url": "https://telegram.me/Avgustina_cr_Bot"
+        },
+        {
+          "id": "yb75u3a4p9n",
+          "type": "link",
+          "label": "РАБОТА МСК",
+          "url": "https://telegram.me/crownshop"
+        },
+        {
+          "id": "7vfkgi84w77",
+          "type": "link",
+          "label": "РАБОТА ЛИСТОВКИ",
+          "url": "https://telegram.me/crownshop"
+        },
+        {
+          "id": "7k8oj6h60do",
+          "type": "link",
+          "label": "НАШИ АКЦИИ",
+          "url": "https://telegra.ph/-02-22-27100"
+        }
+      ]
+    }
+  ],
   "footer": {
     "enabled": false,
     "text": "",
