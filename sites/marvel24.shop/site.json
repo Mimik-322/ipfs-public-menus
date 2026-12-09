@@ -11,7 +11,7 @@
   "title": {
     "text": "marvel24.shop",
     "font": "Inter",
-    "size": 29,
+    "size": 34,
     "color": "#ffffff",
     "align": "center"
   },
@@ -28,7 +28,7 @@
     "size": 19,
     "color": "#fff",
     "background": "#808080",
-    "border": "",
+    "border": "#ffffff",
     "radius": 16
   },
   "buttons": [
