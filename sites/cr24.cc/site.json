@@ -97,29 +97,21 @@
     },
     {
       "id": "6t2cxatkbqa",
-      "type": "modal",
+      "type": "link",
       "label": "ELLEMENT МЕСЕНДЖЕР МОСКВА : ЖМИ ДЛЯ ПЕРЕХОДА",
-      "title": "",
-      "buttons": [
-        {
-          "id": "uny6b66dsp6",
-          "type": "link",
-          "label": "",
-          "url": ""
-        }
-      ]
+      "url": "https://matrix.to/#/@crownshopoperator:matrix.org"
     },
     {
       "id": "ucgpzhj85fx",
       "type": "link",
       "label": "ELLEMENT ОПЕРАТОР ПИТЕР : ЖМИ ДЛЯ ПЕРЕХОДА",
-      "url": ""
+      "url": "https://matrix.to/#/@crownspboperator:matrix.org"
     },
     {
       "id": "6zpatlplmzw",
       "type": "link",
       "label": "ELLEMENT ТЕХПОДДЕРЖКА : ЖМИ ДЛЯ ПЕРЕХОДА",
-      "url": ""
+      "url": "https://matrix.to/#/@crown_supp:matrix.org"
     }
   ],
   "footer": {
