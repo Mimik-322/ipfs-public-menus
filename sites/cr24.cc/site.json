@@ -36,8 +36,57 @@
       "id": "3cc1ysabeg9",
       "type": "modal",
       "label": "КОНТАКТЫ МСК",
-      "title": "КОНТАКТЫ МСК",
-      "buttons": []
+      "title": "",
+      "buttons": [
+        {
+          "id": "5xeqxsehp3k",
+          "type": "link",
+          "label": "ОПЕРАТОР МСК",
+          "url": "https://telegram.me/C_R_555"
+        },
+        {
+          "id": "gspoc3syy51",
+          "type": "link",
+          "label": "ОПТОВЫЕ ПРОДАЖИ МСК",
+          "url": "https://telegram.me/C_R_555"
+        },
+        {
+          "id": "97sps30yh3x",
+          "type": "link",
+          "label": "ТЕХ.ПОДДЕРЖКА МСК",
+          "url": "https://telegram.me/CR_q5284_suppp"
+        },
+        {
+          "id": "qtn0w6iuxe2",
+          "type": "link",
+          "label": "БОТ 1 (ОПЛАТА НА КАРТУ/СБП)",
+          "url": "https://telegram.me/chipii_chipii_bot"
+        },
+        {
+          "id": "lh6ft6fqjq8",
+          "type": "link",
+          "label": "БОТ 2 (ОПЛАТА НА КАРТУ/СБП)",
+          "url": "https://telegram.me/Avgustina_cr_Bot"
+        },
+        {
+          "id": "tulc8lweii4",
+          "type": "link",
+          "label": "РАБОТА МСК",
+          "url": "https://telegram.me/crownshop"
+        },
+        {
+          "id": "76fjp7wwaal",
+          "type": "link",
+          "label": "РАБОТА ЛИСТОВКИ",
+          "url": "https://telegram.me/crownshop"
+        },
+        {
+          "id": "r0xlepwymug",
+          "type": "link",
+          "label": "НАШИ АКЦИИ",
+          "url": "https://telegra.ph/-02-22-27100"
+        }
+      ]
     },
     {
       "id": "4j2ug2cavfp",
