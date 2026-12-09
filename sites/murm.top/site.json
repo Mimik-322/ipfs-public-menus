@@ -9,17 +9,17 @@
     "color": "#ffffff"
   },
   "title": {
-    "text": "murm.top",
-    "font": "Inter",
-    "size": 30,
+    "text": "ДОБРО ПОЖАЛОВАТЬ В МАГАЗИН КАЧЕСТВА",
+    "font": "Montserrat",
+    "size": 25,
     "color": "#ffffff",
     "align": "center"
   },
   "subtitle": {
-    "enabled": false,
-    "text": "",
-    "font": "Inter",
-    "size": 16,
+    "enabled": true,
+    "text": "СОХРАНИТЕ НАШ САЙТ ЧТОБЫ НИКОГДА НЕ ПОТЕРЯТЬ КОНТАКТЫ МАГАЗИНА И НЕ ОПЛАТИТЬ МОШЕННИКАМ",
+    "font": "Montserrat",
+    "size": 18,
     "color": "#aab0bf",
     "align": "center"
   },
