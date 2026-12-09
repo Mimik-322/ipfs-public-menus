@@ -9,7 +9,7 @@
     "color": "#ffffff"
   },
   "title": {
-    "text": "work-24.vip",
+    "text": "КОНТАКТЫ ДЛЯ СОТРУДНИЧЕСТВА (РАБОТА)",
     "font": "Inter",
     "size": 30,
     "color": "#ffffff",
@@ -31,7 +31,20 @@
     "border": "",
     "radius": 14
   },
-  "buttons": [],
+  "buttons": [
+    {
+      "id": "vewittagsm1",
+      "type": "link",
+      "label": "РАБОТА МСК/СПБ",
+      "url": "https://t.me/u3ton"
+    },
+    {
+      "id": "18tk6b846s8",
+      "type": "link",
+      "label": "РАБОТА ЛИСТОВКИ МСК/СПБ",
+      "url": "https://t.me/u3ton"
+    }
+  ],
   "footer": {
     "enabled": false,
     "text": "",
