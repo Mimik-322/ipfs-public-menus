@@ -105,6 +105,74 @@
       "type": "link",
       "label": "ELLEMENT ТЕХПОДДЕРЖКА : ЖМИ ДЛЯ ПЕРЕХОДА",
       "url": "https://matrix.to/#/@crown_supp:matrix.org"
+    },
+    {
+      "id": "7dd44jdl735",
+      "type": "modal",
+      "label": "КОНТАКТЫ ПИТЕР",
+      "title": "",
+      "buttons": [
+        {
+          "id": "1ed7642nfds",
+          "type": "link",
+          "label": "ОПЕРАТОР",
+          "url": "https://telegram.me/crwn247spb"
+        },
+        {
+          "id": "1m4f1az9o9p",
+          "type": "link",
+          "label": "ОПТОВЫЕ ПРОДАЖИ",
+          "url": "https://telegram.me/crwn247spb"
+        },
+        {
+          "id": "s07s5e6jt63",
+          "type": "link",
+          "label": "ТЕХПОДДЕРЖКА",
+          "url": "https://telegram.me/suppspb1"
+        },
+        {
+          "id": "tnef70sizhv",
+          "type": "link",
+          "label": "БОТ 1",
+          "url": "https://t.me/Rembo_friend_bot"
+        },
+        {
+          "id": "v8tslu494ka",
+          "type": "link",
+          "label": "БОТ 2",
+          "url": "https://t.me/Jack_bonifaciu_bot"
+        },
+        {
+          "id": "bpyx0pgvabo",
+          "type": "link",
+          "label": "РАБОТА",
+          "url": "https://crown247.vip/"
+        },
+        {
+          "id": "ixfhrhydftu",
+          "type": "link",
+          "label": "ЛИСТОВКИ",
+          "url": "https://t.me/koronawork"
+        },
+        {
+          "id": "57enl0t1lhj",
+          "type": "link",
+          "label": "НАШИ АКЦИИ",
+          "url": "https://telegra.ph/AKCII-CROWN-06-10"
+        },
+        {
+          "id": "3hrztrrvr4s",
+          "type": "link",
+          "label": "ОПЕРАТОР ELEMENT",
+          "url": "https://matrix.to/#/@crownspboperator:matrix.org"
+        },
+        {
+          "id": "pmhigau7w09",
+          "type": "link",
+          "label": "ТЕХ ELEMENT",
+          "url": "https://matrix.to/#/@crown_spb:matrix.org"
+        }
+      ]
     }
   ],
   "footer": {
