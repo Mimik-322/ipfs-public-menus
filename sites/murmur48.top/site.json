@@ -110,7 +110,61 @@
           "id": "s8b0r2bgc32",
           "type": "link",
           "label": "Оператор СПБ",
-          "url": ""
+          "url": "https://t.me/Mur222_123"
+        },
+        {
+          "id": "i7weis1cvm3",
+          "type": "link",
+          "label": "Тех. Поддержка",
+          "url": "https://telegram.me/M_M_SupSPB"
+        },
+        {
+          "id": "fp4c8fc5uo5",
+          "type": "link",
+          "label": "Бот-1",
+          "url": "https://t.me/ekvmdapJW123_bot"
+        },
+        {
+          "id": "sw9catgzljr",
+          "type": "link",
+          "label": "Бот-2",
+          "url": "https://t.me/feliciars_bot"
+        },
+        {
+          "id": "gwt7n458ms2",
+          "type": "link",
+          "label": "Трудоустройство",
+          "url": "https://24-wrk.vip/"
+        },
+        {
+          "id": "1xpwzsugpku",
+          "type": "link",
+          "label": "Оператор оптовых продаж",
+          "url": "https://t.me/Mur222_123"
+        },
+        {
+          "id": "p4ebmbju1j9",
+          "type": "link",
+          "label": "Акции магазина",
+          "url": "https://telegra.ph/-04-03-3671"
+        },
+        {
+          "id": "986y647pgta",
+          "type": "link",
+          "label": "Работа листовщиком",
+          "url": "https://telegram.me/murshop"
+        },
+        {
+          "id": "vnwd9ksdchl",
+          "type": "link",
+          "label": "Element",
+          "url": "https://matrix.to/#/@murspb:matrix.org"
+        },
+        {
+          "id": "ndyrz4waqkj",
+          "type": "link",
+          "label": "Тех. поддержка Element",
+          "url": "https://matrix.to/#/@supp_spb:matrix.org"
         }
       ]
     }
