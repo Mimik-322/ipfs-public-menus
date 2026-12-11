@@ -40,71 +40,9 @@
     },
     {
       "id": "7mxh9j731p5",
-      "type": "modal",
+      "type": "link",
       "label": "КОНТАКТЫ СПБ",
-      "title": "",
-      "buttons": [
-        {
-          "id": "cs9e43sr7xo",
-          "type": "link",
-          "label": "ОПЕРАТОР ",
-          "url": "https://telegram.me/crwn247spb"
-        },
-        {
-          "id": "3h6ai4mcf8n",
-          "type": "link",
-          "label": "ОПТОВЫЕ ПРОДАЖИ ",
-          "url": "https://telegram.me/crwn247spb"
-        },
-        {
-          "id": "axjua4b5l8e",
-          "type": "link",
-          "label": "ТЕХ ",
-          "url": "https://telegram.me/suppspb1"
-        },
-        {
-          "id": "t0uq5wc2qup",
-          "type": "link",
-          "label": "БОТ 1 ",
-          "url": "https://t.me/Rembo_friend_bot"
-        },
-        {
-          "id": "iljueni5xhm",
-          "type": "link",
-          "label": "БОТ 2 ",
-          "url": "https://t.me/Jack_bonifaciu_bot"
-        },
-        {
-          "id": "ke1gc5xs4s4",
-          "type": "link",
-          "label": "РАБОТА ",
-          "url": "https://t.me/crownshop"
-        },
-        {
-          "id": "gtv3ttxabad",
-          "type": "link",
-          "label": "ЛИСТОВКИ ",
-          "url": "https://t.me/koronawork"
-        },
-        {
-          "id": "ywidbnoqgxm",
-          "type": "link",
-          "label": "НАШИ АКЦИИ ",
-          "url": "https://telegra.ph/AKCII-CROWN-06-10"
-        },
-        {
-          "id": "bm3axtj4mfs",
-          "type": "link",
-          "label": "ОПЕРАТОР ELEMENT ",
-          "url": "https://matrix.to/#/@crownspboperator:matrix.org"
-        },
-        {
-          "id": "l7jnrx06s4e",
-          "type": "link",
-          "label": "ТЕХ ELEMENT ",
-          "url": "https://matrix.to/#/@crown_spb:matrix.org"
-        }
-      ]
+      "url": "https://telegram.me/crownshop"
     },
     {
       "id": "j0y8xhkahy9",
