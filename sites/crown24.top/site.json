@@ -9,7 +9,7 @@
     "color": "#ffffff"
   },
   "title": {
-    "text": "CROWN - SHOP",
+    "text": "Приглашаем всех желающих в нашу дружную команду !",
     "font": "Inter",
     "size": 30,
     "color": "#ffffff",
@@ -34,145 +34,15 @@
   "buttons": [
     {
       "id": "h2t701ecet7",
-      "type": "modal",
+      "type": "link",
       "label": "КОНТАКТЫ МСК",
-      "title": "",
-      "buttons": [
-        {
-          "id": "suguxpmtrun",
-          "type": "link",
-          "label": "ОПЕРАТОР МСК",
-          "url": "https://telegram.me/C_R_555"
-        },
-        {
-          "id": "sdorqmhly5z",
-          "type": "link",
-          "label": "ОПТОВЫЕ ПРОДАЖИ МСК",
-          "url": "https://telegram.me/C_R_555"
-        },
-        {
-          "id": "o3jwqtkw3b6",
-          "type": "link",
-          "label": "ТЕХ.ПОДДЕРЖКА МСК",
-          "url": "https://telegram.me/CR_q5284_suppp"
-        },
-        {
-          "id": "lbp9s6jz8vm",
-          "type": "link",
-          "label": "БОТ 1 (ОПЛАТА НА КАРТУ/СБП",
-          "url": "https://telegram.me/chipii_chipii_bot"
-        },
-        {
-          "id": "u3keam6deiv",
-          "type": "link",
-          "label": "БОТ 2 (ОПЛАТА НА КАРТУ/СБП)",
-          "url": "https://telegram.me/Avgustina_cr_Bot"
-        },
-        {
-          "id": "b8nadh24llz",
-          "type": "link",
-          "label": "РАБОТА МСК",
-          "url": "https://telegram.me/crownshop"
-        },
-        {
-          "id": "iw4h8xawq79",
-          "type": "link",
-          "label": "РАБОТА ЛИСТОВКИ",
-          "url": "https://telegram.me/crownshop"
-        },
-        {
-          "id": "y71hx2dyvcg",
-          "type": "link",
-          "label": "НАШИ АКЦИИ",
-          "url": "https://telegra.ph/-02-22-27100"
-        }
-      ]
+      "url": "https://telegram.me/crownshop"
     },
     {
       "id": "xnjmfcwc8fe",
-      "type": "modal",
+      "type": "link",
       "label": "КОНТАКТЫ СПБ",
-      "title": "",
-      "buttons": [
-        {
-          "id": "989q2wvuiuf",
-          "type": "link",
-          "label": "ОПЕРАТОР",
-          "url": "https://telegram.me/crwn247spb"
-        },
-        {
-          "id": "fzzk7ljgtha",
-          "type": "link",
-          "label": "ОПТОВЫЕ ПРОДАЖИ",
-          "url": "https://telegram.me/crwn247spb"
-        },
-        {
-          "id": "dvu9r4nuzz3",
-          "type": "link",
-          "label": "ТЕХПОДДЕРЖКА",
-          "url": "https://telegram.me/suppspb1"
-        },
-        {
-          "id": "v3oesshr6w6",
-          "type": "link",
-          "label": "БОТ 1",
-          "url": "https://t.me/Rembo_friend_bot"
-        },
-        {
-          "id": "tygtsfl9cnl",
-          "type": "link",
-          "label": "БОТ 2",
-          "url": "https://t.me/Jack_bonifaciu_bot"
-        },
-        {
-          "id": "gecayyilhq0",
-          "type": "link",
-          "label": "РАБОТА",
-          "url": "https://crown247.vip/"
-        },
-        {
-          "id": "y0e0qvfro3m",
-          "type": "link",
-          "label": "ЛИСТОВКИ",
-          "url": "https://t.me/koronawork"
-        },
-        {
-          "id": "8w7z4n67suh",
-          "type": "link",
-          "label": "НАШИ АКЦИИ",
-          "url": "https://telegra.ph/AKCII-CROWN-06-10"
-        },
-        {
-          "id": "7ym7ltgdy72",
-          "type": "link",
-          "label": "ОПЕРАТОР ELEMENT",
-          "url": "https://matrix.to/#/@crownspboperator:matrix.org"
-        },
-        {
-          "id": "7wq0qhcgcvs",
-          "type": "link",
-          "label": "ТЕХ ELEMENT",
-          "url": "https://matrix.to/#/@crown_spb:matrix.org"
-        }
-      ]
-    },
-    {
-      "id": "bf3iwdz81dk",
-      "type": "link",
-      "label": "ELLEMENT МЕСЕНДЖЕР МОСКВА : ЖМИ ДЛЯ ПЕРЕХОДА",
-      "url": "https://matrix.to/#/@crownshopoperator:matrix.org"
-    },
-    {
-      "id": "my5til967g3",
-      "type": "link",
-      "label": "ELLEMENT ОПЕРАТОР ПИТЕР : ЖМИ ДЛЯ ПЕРЕХОДА",
-      "url": "https://matrix.to/#/@crownspboperator:matrix.org"
-    },
-    {
-      "id": "905vkph5jhg",
-      "type": "link",
-      "label": "ELLEMENT ТЕХПОДДЕРЖКА : ЖМИ ДЛЯ ПЕРЕХОДА",
-      "url": "https://matrix.to/#/@crown_supp:matrix.org"
+      "url": "https://telegram.me/crownshop"
     }
   ],
   "footer": {
