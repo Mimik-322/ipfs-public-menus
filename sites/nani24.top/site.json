@@ -12,7 +12,7 @@
     "text": "Лучший стафф в вашем городе",
     "font": "Inter",
     "size": 49,
-    "color": "#ffffff",
+    "color": "#c0c0c0",
     "align": "center"
   },
   "subtitle": {
