@@ -36,12 +36,12 @@
       "id": "b6w1hpgw6ne",
       "type": "modal",
       "label": "КОНТАКТЫ МСК",
-      "title": "ОПЕРАТОР МСК",
+      "title": "МСК",
       "buttons": [
         {
           "id": "hr8vsmlhcxc",
           "type": "link",
-          "label": "",
+          "label": "ОПЕРАТОР МСК",
           "url": "https://telegram.me/C_R_555"
         },
         {
