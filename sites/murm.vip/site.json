@@ -9,15 +9,15 @@
     "color": "#ffffff"
   },
   "title": {
-    "text": "murm.vip",
+    "text": "ДОБРО ПОЖАЛОВАТЬ В МАГАЗИН КАЧЕСТВА",
     "font": "Inter",
     "size": 30,
     "color": "#ffffff",
     "align": "center"
   },
   "subtitle": {
-    "enabled": false,
-    "text": "",
+    "enabled": true,
+    "text": "СОХРАНИТЕ НАШ САЙТ ЧТОБЫ НИКОГДА НЕ ПОТЕРЯТЬ КОНТАКТЫ МАГАЗИНА И НЕ ОПЛАТИТЬ МОШЕННИКАМ",
     "font": "Inter",
     "size": 16,
     "color": "#aab0bf",
@@ -31,7 +31,70 @@
     "border": "",
     "radius": 14
   },
-  "buttons": [],
+  "buttons": [
+    {
+      "id": "2pmpdjwyiak",
+      "type": "modal",
+      "label": "",
+      "title": "",
+      "buttons": [
+        {
+          "id": "inf9quaojb8",
+          "type": "link",
+          "label": "Оператор МСК",
+          "url": "https://telegram.me/topM_MBro137"
+        },
+        {
+          "id": "3o2m2wm5vgo",
+          "type": "link",
+          "label": "Тех. Поддержка",
+          "url": "https://telegram.me/Myr_supp11"
+        },
+        {
+          "id": "43ub2wjpkvf",
+          "type": "link",
+          "label": "Бот-1",
+          "url": "https://t.me/MaksWIN827_bot"
+        },
+        {
+          "id": "54rtvepspn0",
+          "type": "link",
+          "label": "Бот-2",
+          "url": "https://t.me/Marcus_wew_Bot"
+        },
+        {
+          "id": "wyiggi8zx0y",
+          "type": "link",
+          "label": "Бот-3",
+          "url": "https://t.me/New7099666bot_bot"
+        },
+        {
+          "id": "nz5ipx917lx",
+          "type": "link",
+          "label": "Трудоустройство",
+          "url": "https://24-wrk.vip/"
+        },
+        {
+          "id": "8t7wihvfgtt",
+          "type": "link",
+          "label": "Работа Листовщиком",
+          "url": "https://telegram.me/murshop"
+        },
+        {
+          "id": "gm0uknluqid",
+          "type": "link",
+          "label": "Оператор Продаж Element",
+          "url": "https://matrix.to/#/@murshopoperator:matrix.org"
+        },
+        {
+          "id": "34qxz4wn3m7",
+          "type": "link",
+          "label": "Тех. Поддерджка Element",
+          "url": "https://matrix.to/#/@supp_bro:matrix.org"
+        }
+      ]
+    }
+  ],
   "footer": {
     "enabled": false,
     "text": "",
