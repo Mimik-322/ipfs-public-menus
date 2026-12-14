@@ -82,10 +82,9 @@
         },
         {
           "id": "2dsasqg30wj",
-          "type": "modal",
+          "type": "link",
           "label": "НАШИ АКЦИИ ",
-          "title": "",
-          "buttons": []
+          "url": ""
         },
         {
           "id": "c0yqv9lo5xk",
