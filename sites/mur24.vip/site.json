@@ -141,26 +141,26 @@
           "type": "link",
           "label": "Листовщики",
           "url": "https://telegram.me/murshop"
+        },
+        {
+          "id": "6e7wlzai8jt",
+          "type": "link",
+          "label": "Оператор Продаж Element",
+          "url": "https://matrix.to/#/@murspb:matrix.org"
+        },
+        {
+          "id": "knqssznh0gx",
+          "type": "link",
+          "label": "Оператор Тех поддержки Element",
+          "url": "https://matrix.to/#/@supp_spb:matrix.org"
+        },
+        {
+          "id": "uvnk5m2sakd",
+          "type": "link",
+          "label": "Акции Магазина",
+          "url": "https://telegra.ph/-04-03-3671"
         }
       ]
-    },
-    {
-      "id": "j4jsqwgtih5",
-      "type": "link",
-      "label": "Оператор Продаж Element",
-      "url": "https://matrix.to/#/@murspb:matrix.org"
-    },
-    {
-      "id": "fzyxzbgpodn",
-      "type": "link",
-      "label": "Оператор Тех поддержки Element",
-      "url": "https://matrix.to/#/@supp_spb:matrix.org"
-    },
-    {
-      "id": "abriyfcju8b",
-      "type": "link",
-      "label": "Акции Магазина",
-      "url": "https://telegra.ph/-04-03-3671"
     }
   ],
   "footer": {
