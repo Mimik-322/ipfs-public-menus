@@ -9,7 +9,7 @@
     "color": "#ffffff"
   },
   "title": {
-    "text": "Test",
+    "text": "БАРМАЛЕЙ ШОП",
     "font": "Inter",
     "size": 30,
     "color": "#ffffff",
@@ -34,9 +34,71 @@
   "buttons": [
     {
       "id": "livivf5k5en",
+      "type": "modal",
+      "label": "КОНТАКТЫ МСК/СПБ",
+      "title": "",
+      "buttons": [
+        {
+          "id": "vupsqrm663q",
+          "type": "link",
+          "label": "ОПЕРАТОР МСК/СПБ",
+          "url": "https://t.me/Barm_BRMMSK"
+        },
+        {
+          "id": "3di72jvs6wf",
+          "type": "link",
+          "label": "ОПТОВЫЕ ПРОДАЖИ МСК/СПБ",
+          "url": "https://t.me/Barm_BRMMSK"
+        },
+        {
+          "id": "ht65sezw7in",
+          "type": "link",
+          "label": "ТЕХ.ПОДДЕРЖКА МСК/СПБ",
+          "url": "https://t.me/Aybolit_6996"
+        },
+        {
+          "id": "2w57zvmh7w2",
+          "type": "link",
+          "label": "БОТ 1 (ОПЛАТА НА КАРТУ/СБП)",
+          "url": "https://t.me/gloriya1_bot"
+        },
+        {
+          "id": "g72ge6rn8ia",
+          "type": "link",
+          "label": "БОТ 2 (ОПЛАТА НА КАРТУ/СБП)",
+          "url": "https://t.me/Barma3good_bot"
+        },
+        {
+          "id": "gfh1ukutb2w",
+          "type": "link",
+          "label": "НАШИ АКЦИИ МСК/СПБ",
+          "url": "https://telegra.ph/Akcii-Barmalej-07-01"
+        },
+        {
+          "id": "exdbr8jebst",
+          "type": "link",
+          "label": "ОПЕРАТОР ELEMENT",
+          "url": "https://matrix.to/#/@barma_barmaley:matrix.org"
+        },
+        {
+          "id": "kviy2tydcq5",
+          "type": "link",
+          "label": "ТЕХПОДДЕРЖКА ELEMENT",
+          "url": "https://matrix.to/#/@aibolit_msk:matrix.org"
+        }
+      ]
+    },
+    {
+      "id": "g6yuapplk43",
       "type": "link",
-      "label": "Test",
-      "url": "https://www.google.com/"
+      "label": "РАБОТА МСК/СПБ",
+      "url": "https://t.me/u3ton"
+    },
+    {
+      "id": "53vu6zlplok",
+      "type": "link",
+      "label": "РАБОТА ЛИСТОВКИ МСК/СПБ",
+      "url": "https://t.me/cupkeys"
     }
   ],
   "footer": {
