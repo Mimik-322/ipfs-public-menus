@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "page": {
+    "background": "#0e0f14",
+    "background2": ""
+  },
+  "modal": {
+    "background": "#171a23",
+    "color": "#ffffff"
+  },
+  "title": {
+    "text": "БАРМАЛЕЙ ШОП",
+    "font": "Inter",
+    "size": 56,
+    "color": "#ffffff",
+    "align": "center"
+  },
+  "subtitle": {
+    "enabled": false,
+    "text": "",
+    "font": "Inter",
+    "size": 16,
+    "color": "#aab0bf",
+    "align": "center"
+  },
+  "buttonStyle": {
+    "font": "Inter",
+    "size": 16,
+    "color": "#ffffff",
+    "background": "#272c3a",
+    "border": "#55554774",
+    "radius": 14
+  },
+  "buttons": [
+    {
+      "id": "cel2n3111hc",
+      "type": "modal",
+      "label": "КОНТАКТЫ МСК/СПБ",
+      "title": "",
+      "buttons": [
+        {
+          "id": "gz2bci6yclt",
+          "type": "link",
+          "label": "ОПЕРАТОР МСК/СПБ",
+          "url": "https://t.me/Barm_BRMMSK"
+        },
+        {
+          "id": "x7mj0u7ofpd",
+          "type": "link",
+          "label": "ОПТОВЫЕ ПРОДАЖИ МСК/СПБ",
+          "url": "https://t.me/Barm_BRMMSK"
+        },
+        {
+          "id": "0cnx1lyvie5",
+          "type": "link",
+          "label": "ТЕХ.ПОДДЕРЖКА МСК/СПБ",
+          "url": "https://t.me/Aybolit_6996"
+        },
+        {
+          "id": "dksibhetm4v",
+          "type": "link",
+          "label": "БОТ 1 (ОПЛАТА НА КАРТУ/СБП)",
+          "url": "https://t.me/gloriya1_bot"
+        },
+        {
+          "id": "pfgwuzf0qq5",
+          "type": "link",
+          "label": "БОТ 2 (ОПЛАТА НА КАРТУ/СБП)",
+          "url": "https://t.me/Barma3good_bot"
+        },
+        {
+          "id": "imaq0pdmvy4",
+          "type": "link",
+          "label": "РАБОТА МСК/СПБ",
+          "url": "https://t.me/u3ton"
+        },
+        {
+          "id": "eo7pofaiz8n",
+          "type": "link",
+          "label": "РАБОТА ЛИСТОВКИ МСК/СПБ",
+          "url": "https://t.me/cupkeys"
+        },
+        {
+          "id": "zo8hxcq42k3",
+          "type": "link",
+          "label": "НАШИ АКЦИИ МСК/СПБ",
+          "url": "https://telegra.ph/Akcii-Barmalej-07-01"
+        }
+      ]
+    },
+    {
+      "id": "dt5qi9wxmmh",
+      "type": "link",
+      "label": "ОПЕРАТОР ELEMENT",
+      "url": "https://matrix.to/#/@barma_barmaley:matrix.org"
+    },
+    {
+      "id": "bnklmvd00de",
+      "type": "link",
+      "label": "ТЕХПОДДЕРЖКА ELEMENT",
+      "url": "https://matrix.to/#/@aibolit_msk:matrix.org"
+    }
+  ],
+  "footer": {
+    "enabled": false,
+    "text": "",
+    "font": "Inter",
+    "size": 13,
+    "color": "#717789",
+    "align": "center"
+  }
+}

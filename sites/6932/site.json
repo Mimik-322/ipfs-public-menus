@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "page": {
+    "background": "#0e0f14",
+    "background2": ""
+  },
+  "modal": {
+    "background": "#171a23",
+    "color": "#ffffff"
+  },
+  "title": {
+    "text": "ДОБРО ПОЖАЛОВАТЬ В МАГАЗИН КАЧЕСТВА",
+    "font": "Inter",
+    "size": 30,
+    "color": "#ffffff",
+    "align": "center"
+  },
+  "subtitle": {
+    "enabled": true,
+    "text": "СОХРАНИТЕ НАШ САЙТ ЧТОБЫ НИКОГДА НЕ ПОТЕРЯТЬ КОНТАКТЫ МАГАЗИНА И НЕ ОПЛАТИТЬ МОШЕННИКАМ",
+    "font": "Inter",
+    "size": 16,
+    "color": "#aab0bf",
+    "align": "center"
+  },
+  "buttonStyle": {
+    "font": "Inter",
+    "size": 16,
+    "color": "#ffffff",
+    "background": "#272c3a",
+    "border": "",
+    "radius": 14
+  },
+  "buttons": [
+    {
+      "id": "videqzp6rqo",
+      "type": "modal",
+      "label": "Контакты МСК",
+      "title": "",
+      "buttons": [
+        {
+          "id": "gf82mk5i2kd",
+          "type": "link",
+          "label": "Оператор МСК",
+          "url": "https://telegram.me/topM_MBro137"
+        },
+        {
+          "id": "mij3anazinu",
+          "type": "link",
+          "label": "Тех. Поддержка",
+          "url": "https://telegram.me/Myr_supp11"
+        },
+        {
+          "id": "28vzbgkdyn2",
+          "type": "link",
+          "label": "Бот-1",
+          "url": "https://t.me/MaksWIN827_bot"
+        },
+        {
+          "id": "2miuynn15yo",
+          "type": "link",
+          "label": "Бот-2",
+          "url": "https://t.me/Marcus_wew_Bot"
+        },
+        {
+          "id": "hkgf1d7k7gf",
+          "type": "link",
+          "label": "Бот-3",
+          "url": "https://t.me/New7099666bot_bot"
+        },
+        {
+          "id": "dg315ryjsiv",
+          "type": "link",
+          "label": "Трудоустройство",
+          "url": "https://24-wrk.vip/"
+        },
+        {
+          "id": "309yctyjz6z",
+          "type": "link",
+          "label": "Работа листовщиком",
+          "url": "https://telegram.me/murshop"
+        },
+        {
+          "id": "egvkcomtcb1",
+          "type": "link",
+          "label": "Оператор продаж Element",
+          "url": "https://matrix.to/#/@murshopoperator:matrix.org"
+        },
+        {
+          "id": "zvkrt6o8t6x",
+          "type": "link",
+          "label": "Тех. поддержка Element",
+          "url": "https://matrix.to/#/@supp_bro:matrix.org"
+        },
+        {
+          "id": "q87e2y5ldqa",
+          "type": "link",
+          "label": "Акции Магазина",
+          "url": "https://telegra.ph/Akcii-MSK-11-27"
+        }
+      ]
+    },
+    {
+      "id": "qmu6w2qijft",
+      "type": "modal",
+      "label": "Контакты СПБ",
+      "title": "",
+      "buttons": [
+        {
+          "id": "s8b0r2bgc32",
+          "type": "link",
+          "label": "Оператор СПБ",
+          "url": "https://t.me/Mur222_123"
+        },
+        {
+          "id": "i7weis1cvm3",
+          "type": "link",
+          "label": "Тех. Поддержка",
+          "url": "https://telegram.me/M_M_SupSPB"
+        },
+        {
+          "id": "fp4c8fc5uo5",
+          "type": "link",
+          "label": "Бот-1",
+          "url": "https://t.me/ekvmdapJW123_bot"
+        },
+        {
+          "id": "sw9catgzljr",
+          "type": "link",
+          "label": "Бот-2",
+          "url": "https://t.me/feliciars_bot"
+        },
+        {
+          "id": "gwt7n458ms2",
+          "type": "link",
+          "label": "Трудоустройство",
+          "url": "https://24-wrk.vip/"
+        },
+        {
+          "id": "1xpwzsugpku",
+          "type": "link",
+          "label": "Оператор оптовых продаж",
+          "url": "https://t.me/Mur222_123"
+        },
+        {
+          "id": "p4ebmbju1j9",
+          "type": "link",
+          "label": "Акции магазина",
+          "url": "https://telegra.ph/-04-03-3671"
+        },
+        {
+          "id": "986y647pgta",
+          "type": "link",
+          "label": "Работа листовщиком",
+          "url": "https://telegram.me/murshop"
+        },
+        {
+          "id": "vnwd9ksdchl",
+          "type": "link",
+          "label": "Element",
+          "url": "https://matrix.to/#/@murspb:matrix.org"
+        },
+        {
+          "id": "ndyrz4waqkj",
+          "type": "link",
+          "label": "Тех. поддержка Element",
+          "url": "https://matrix.to/#/@supp_spb:matrix.org"
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "enabled": false,
+    "text": "",
+    "font": "Inter",
+    "size": 13,
+    "color": "#717789",
+    "align": "center"
+  }
+}

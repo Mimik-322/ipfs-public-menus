@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "page": {
+    "background": "#0e0f14",
+    "background2": ""
+  },
+  "modal": {
+    "background": "#171a23",
+    "color": "#ffffff"
+  },
+  "title": {
+    "text": "CROWN - SHOP",
+    "font": "Inter",
+    "size": 30,
+    "color": "#ffffff",
+    "align": "center"
+  },
+  "subtitle": {
+    "enabled": false,
+    "text": "",
+    "font": "Inter",
+    "size": 16,
+    "color": "#aab0bf",
+    "align": "center"
+  },
+  "buttonStyle": {
+    "font": "Inter",
+    "size": 16,
+    "color": "#ffffff",
+    "background": "#272c3a",
+    "border": "",
+    "radius": 14
+  },
+  "buttons": [
+    {
+      "id": "ko1nocnjgrr",
+      "type": "modal",
+      "label": "КОНТАКТЫ МСК",
+      "title": "",
+      "buttons": [
+        {
+          "id": "gl9f5lg5nf4",
+          "type": "link",
+          "label": "ОПЕРАТОР МСК",
+          "url": "https://telegram.me/C_R_555"
+        },
+        {
+          "id": "afiy0u4yv6r",
+          "type": "link",
+          "label": "ОПТОВЫЕ ПРОДАЖИ МСК",
+          "url": "https://telegram.me/C_R_555"
+        },
+        {
+          "id": "sbukzbbk01r",
+          "type": "link",
+          "label": "ТЕХ.ПОДДЕРЖКА МСК",
+          "url": "https://telegram.me/CR_q5284_suppp"
+        },
+        {
+          "id": "00pch8h779h",
+          "type": "link",
+          "label": "БОТ 1 (ОПЛАТА НА КАРТУ/СБП)",
+          "url": "https://telegram.me/chipii_chipii_bot"
+        },
+        {
+          "id": "0zuy6ekuchx",
+          "type": "link",
+          "label": "БОТ 2 (ОПЛАТА НА КАРТУ/СБП)",
+          "url": "https://telegram.me/Avgustina_cr_Bot"
+        },
+        {
+          "id": "9ph0hitvh8a",
+          "type": "link",
+          "label": "РАБОТА МСК",
+          "url": "https://telegram.me/crownshop"
+        },
+        {
+          "id": "0zoqyxfclig",
+          "type": "link",
+          "label": "РАБОТА ЛИСТОВКИ",
+          "url": "https://telegram.me/crownshop"
+        },
+        {
+          "id": "01pu8mdcq1w",
+          "type": "link",
+          "label": "НАШИ АКЦИИ",
+          "url": "https://telegra.ph/-02-22-27100"
+        },
+        {
+          "id": "y2ulwh2sun6",
+          "type": "link",
+          "label": "ELLEMENT МЕСЕНДЖЕР МОСКВА : ЖМИ ДЛЯ ПЕРЕХОДА",
+          "url": "https://matrix.to/#/@crownshopoperator:matrix.org"
+        },
+        {
+          "id": "jzrfki6jzzr",
+          "type": "link",
+          "label": "ELLEMENT ТЕХПОДДЕРЖКА : ЖМИ ДЛЯ ПЕРЕХОДА",
+          "url": "https://matrix.to/#/@crown_supp:matrix.org"
+        }
+      ]
+    },
+    {
+      "id": "bp7hxwa37vh",
+      "type": "modal",
+      "label": "КОНТАКТЫ СПБ",
+      "title": "",
+      "buttons": [
+        {
+          "id": "avws7d8txrg",
+          "type": "link",
+          "label": "ОПЕРАТОР",
+          "url": "https://telegram.me/crwn247spb"
+        },
+        {
+          "id": "7xwl8s8n1ko",
+          "type": "link",
+          "label": "ОПТОВЫЕ ПРОДАЖИ",
+          "url": "https://telegram.me/crwn247spb"
+        },
+        {
+          "id": "pzcvj1307kv",
+          "type": "link",
+          "label": "ТЕХ",
+          "url": "https://telegram.me/suppspb1"
+        },
+        {
+          "id": "dsevsebbdvq",
+          "type": "link",
+          "label": "БОТ 1 ",
+          "url": "https://t.me/Rembo_friend_bot"
+        },
+        {
+          "id": "883r28jfjnm",
+          "type": "link",
+          "label": "БОТ 2 ",
+          "url": "https://t.me/Jack_bonifaciu_bot"
+        },
+        {
+          "id": "6k5qgmmeva5",
+          "type": "link",
+          "label": "РАБОТА ",
+          "url": "https://t.me/crownshop"
+        },
+        {
+          "id": "4ywuurwtyen",
+          "type": "link",
+          "label": "ЛИСТОВКИ ",
+          "url": "https://t.me/koronawork"
+        },
+        {
+          "id": "qrqf9qrp5bq",
+          "type": "link",
+          "label": "НАШИ АКЦИИ ",
+          "url": "https://telegra.ph/AKCII-CROWN-06-10"
+        },
+        {
+          "id": "ga1ggizbc6y",
+          "type": "link",
+          "label": "ОПЕРАТОР ELEMENT ",
+          "url": "https://matrix.to/#/@crownspboperator:matrix.org"
+        },
+        {
+          "id": "x0qzbyluj79",
+          "type": "link",
+          "label": "ТЕХ ELEMENT ",
+          "url": "https://matrix.to/#/@crown_spb:matrix.org"
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "enabled": false,
+    "text": "",
+    "font": "Inter",
+    "size": 13,
+    "color": "#717789",
+    "align": "center"
+  }
+}
