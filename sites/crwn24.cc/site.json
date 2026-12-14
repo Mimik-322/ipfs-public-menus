@@ -82,9 +82,10 @@
         },
         {
           "id": "2dsasqg30wj",
-          "type": "link",
+          "type": "modal",
           "label": "НАШИ АКЦИИ ",
-          "url": "https://telegra.ph/AKCII-CROWN-06-10"
+          "title": "",
+          "buttons": []
         },
         {
           "id": "c0yqv9lo5xk",
