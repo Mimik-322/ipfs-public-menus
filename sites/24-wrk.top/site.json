@@ -31,7 +31,14 @@
     "border": "",
     "radius": 14
   },
-  "buttons": [],
+  "buttons": [
+    {
+      "id": "4yxr7y83e2q",
+      "type": "link",
+      "label": "РАБОТА МОСКВА",
+      "url": "https://t.me/murshop"
+    }
+  ],
   "footer": {
     "enabled": false,
     "text": "",
