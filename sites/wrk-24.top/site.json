@@ -37,6 +37,18 @@
       "type": "link",
       "label": "РАБОТА МОСКВА",
       "url": "https://t.me/murshop"
+    },
+    {
+      "id": "3qj9nrdr5o7",
+      "type": "link",
+      "label": "РАБОТА САНКТ ПЕТЕРБУРГ",
+      "url": "https://t.me/murshop"
+    },
+    {
+      "id": "tn1bdyyqfnx",
+      "type": "link",
+      "label": "РАБОТА ВРН",
+      "url": "https://telegram.me/betarangs"
     }
   ],
   "footer": {
