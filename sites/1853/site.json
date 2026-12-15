@@ -2,52 +2,55 @@
   "version": 1,
   "page": {
     "background": "#0e0f14",
-    "background2": ""
+    "background2": "",
+    "image": "bg-fecc63e0910e.webp",
+    "overlay": 30,
+    "valign": "center"
   },
   "modal": {
     "background": "#171a23",
     "color": "#ffffff"
   },
   "title": {
-    "text": "Лучшие условия на рынке, ЗП от 150к рублей в неделю ",
-    "font": "Inter",
-    "size": 30,
+    "text": "ДОБРО ПОЖАЛОВАТЬ В МАГАЗИН КАЧЕСТВА",
+    "font": "Montserrat",
+    "size": 25,
     "color": "#ffffff",
     "align": "center"
   },
   "subtitle": {
-    "enabled": false,
-    "text": "",
-    "font": "Inter",
-    "size": 16,
-    "color": "#aab0bf",
+    "enabled": true,
+    "text": "ПОДБЕРЕМ ВАКАНСИЮ КАЖДОМУ",
+    "font": "Roboto",
+    "size": 15,
+    "color": "#ffffff",
     "align": "center"
   },
   "buttonStyle": {
     "font": "Inter",
     "size": 16,
-    "color": "#ffffff",
-    "background": "#272c3a",
-    "border": "",
-    "radius": 14
+    "color": "#000000",
+    "background": "#ffffff",
+    "border": "#000000",
+    "radius": 25
   },
   "buttons": [
     {
       "id": "rrsallw9yge",
       "type": "link",
-      "label": "РАБОТА МСК",
+      "label": "РАБОТА МОСКВА",
       "url": "https://t.me/murshop"
     },
     {
       "id": "m2bez56odzt",
       "type": "link",
-      "label": "РАБОТА СПБ ",
+      "label": "РАБОТА САНКТ-ПЕТЕРБУРГ",
       "url": "https://t.me/murshop"
     },
     {
       "id": "kpkjgidc0i1",
       "type": "link",
-      "label": "РАБОТА ВРН",
+      "label": "РАБОТА ВОРОНЕЖ",
       "url": "https://telegram.me/betarangs"
     }
   ],
