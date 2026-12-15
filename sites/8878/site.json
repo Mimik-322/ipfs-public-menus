@@ -2,7 +2,10 @@
   "version": 1,
   "page": {
     "background": "#0e0f14",
-    "background2": ""
+    "background2": "",
+    "image": "bg-72243367cf9c.webp",
+    "overlay": 30,
+    "valign": "center"
   },
   "modal": {
     "background": "#171a23",
