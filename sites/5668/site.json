@@ -4,7 +4,7 @@
     "background": "#0e0f14",
     "background2": "",
     "image": "bg-c064d0b209f7.webp",
-    "overlay": 30,
+    "overlay": 0,
     "valign": "center"
   },
   "modal": {
@@ -13,9 +13,9 @@
   },
   "title": {
     "text": "🍒 Nani Shop 🍒",
-    "font": "Inter",
-    "size": 45,
-    "color": "#ffffff",
+    "font": "Unbounded",
+    "size": 14,
+    "color": "#000000",
     "align": "center"
   },
   "subtitle": {
@@ -29,10 +29,10 @@
   "buttonStyle": {
     "font": "Inter",
     "size": 16,
-    "color": "#ffffff",
-    "background": "#272c3a",
-    "border": "",
-    "radius": 14
+    "color": "#b0b0b0",
+    "background": "#800000",
+    "border": "#ffffff",
+    "radius": 31
   },
   "buttons": [
     {
