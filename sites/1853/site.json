@@ -13,7 +13,7 @@
   },
   "title": {
     "text": "ДОБРО ПОЖАЛОВАТЬ В МАГАЗИН КАЧЕСТВА",
-    "font": "Montserrat",
+    "font": "Open Sans",
     "size": 25,
     "color": "#ffffff",
     "align": "center"
@@ -21,18 +21,18 @@
   "subtitle": {
     "enabled": true,
     "text": "ПОДБЕРЕМ ВАКАНСИЮ КАЖДОМУ",
-    "font": "Roboto",
-    "size": 15,
+    "font": "Unbounded",
+    "size": 12,
     "color": "#ffffff",
     "align": "center"
   },
   "buttonStyle": {
     "font": "Inter",
-    "size": 16,
+    "size": 14,
     "color": "#000000",
     "background": "#ffffff",
     "border": "#000000",
-    "radius": 25
+    "radius": 40
   },
   "buttons": [
     {
