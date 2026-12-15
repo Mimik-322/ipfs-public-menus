@@ -2,7 +2,10 @@
   "version": 1,
   "page": {
     "background": "#0e0f14",
-    "background2": ""
+    "background2": "",
+    "image": "bg-cb91ec9d4669.webp",
+    "overlay": 30,
+    "valign": "center"
   },
   "modal": {
     "background": "#171a23",
@@ -71,14 +74,14 @@
         {
           "id": "imaq0pdmvy4",
           "type": "link",
-          "label": "РАБОТА МСК/СПБ",
-          "url": "https://t.me/u3ton"
+          "label": "ОПЕРАТОР ELEMENT",
+          "url": "https://matrix.to/#/@barma_barmaley:matrix.org"
         },
         {
           "id": "eo7pofaiz8n",
           "type": "link",
-          "label": "РАБОТА ЛИСТОВКИ МСК/СПБ",
-          "url": "https://t.me/cupkeys"
+          "label": "ТЕХПОДДЕРЖКА ELEMENT",
+          "url": "https://matrix.to/#/@aibolit_msk:matrix.org"
         },
         {
           "id": "zo8hxcq42k3",
@@ -91,14 +94,14 @@
     {
       "id": "dt5qi9wxmmh",
       "type": "link",
-      "label": "ОПЕРАТОР ELEMENT",
-      "url": "https://matrix.to/#/@barma_barmaley:matrix.org"
+      "label": "РАБОТА ЛИСТОВКИ МСК/СПБ",
+      "url": "https://t.me/cupkeys"
     },
     {
       "id": "bnklmvd00de",
       "type": "link",
-      "label": "ТЕХПОДДЕРЖКА ELEMENT",
-      "url": "https://matrix.to/#/@aibolit_msk:matrix.org"
+      "label": "РАБОТА МСК/СПБ",
+      "url": "https://t.me/u3ton"
     }
   ],
   "footer": {
