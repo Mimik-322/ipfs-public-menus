@@ -3,9 +3,9 @@
   "page": {
     "background": "#0e0f14",
     "background2": "",
-    "image": "bg-4a365366cdfe.webp",
+    "image": "bg-b29ba8dcf4ce.webp",
     "overlay": 30,
-    "valign": "center"
+    "valign": "top"
   },
   "modal": {
     "background": "#171a23",
