@@ -13,8 +13,8 @@
   },
   "title": {
     "text": "Лучший стафф в вашем городе",
-    "font": "Inter",
-    "size": 27,
+    "font": "Unbounded",
+    "size": 20,
     "color": "#ffffff",
     "align": "center"
   },
