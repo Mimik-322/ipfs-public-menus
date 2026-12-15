@@ -4,24 +4,24 @@
     "background": "#0e0f14",
     "background2": "",
     "image": "bg-370b358c0948.webp",
-    "overlay": 30,
+    "overlay": 75,
     "valign": "center"
   },
   "modal": {
-    "background": "#171a23",
-    "color": "#ffffff"
+    "background": "#c0c0c0",
+    "color": "#343434"
   },
   "title": {
-    "text": "КОНТАКТЫ ДЛЯ СОТРУДНИЧЕСТВА (РАБОТА)",
-    "font": "Inter",
-    "size": 30,
-    "color": "#ffffff",
+    "text": "КОНТАКТЫ ДЛЯ СОТРУДНИЧЕСТВА",
+    "font": "Unbounded",
+    "size": 26,
+    "color": "#c0c0c0",
     "align": "center"
   },
   "subtitle": {
-    "enabled": false,
-    "text": "",
-    "font": "Inter",
+    "enabled": true,
+    "text": "ЗП от 250к в неделю ",
+    "font": "Nunito",
     "size": 16,
     "color": "#aab0bf",
     "align": "center"
@@ -29,10 +29,10 @@
   "buttonStyle": {
     "font": "Inter",
     "size": 16,
-    "color": "#ffffff",
+    "color": "#c0c0c0",
     "background": "#272c3a",
-    "border": "",
-    "radius": 14
+    "border": "#ffffff",
+    "radius": 26
   },
   "buttons": [
     {
