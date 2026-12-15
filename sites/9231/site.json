@@ -4,18 +4,18 @@
     "background": "#0e0f14",
     "background2": "",
     "image": "bg-72243367cf9c.webp",
-    "overlay": 30,
-    "valign": "top"
+    "overlay": 70,
+    "valign": "center"
   },
   "modal": {
-    "background": "#171a23",
-    "color": "#ffffff"
+    "background": "#c0c0c0",
+    "color": "#343434"
   },
   "title": {
-    "text": "БАРМАЛЕЙ ШОП",
-    "font": "Oswald",
-    "size": 56,
-    "color": "#ffffff",
+    "text": "Бармалей SHOP",
+    "font": "Unbounded",
+    "size": 26,
+    "color": "#c0c0c0",
     "align": "center"
   },
   "subtitle": {
@@ -27,12 +27,12 @@
     "align": "center"
   },
   "buttonStyle": {
-    "font": "Inter",
+    "font": "Rubik",
     "size": 16,
-    "color": "#ffffff",
+    "color": "#c0c0c0",
     "background": "#272c3a",
-    "border": "#55554774",
-    "radius": 14
+    "border": "#ffffff",
+    "radius": 27
   },
   "buttons": [
     {
