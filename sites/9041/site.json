@@ -12,9 +12,9 @@
     "color": "#ffffff"
   },
   "title": {
-    "text": "Вас приветсвует Бармалей шоп ",
-    "font": "Rubik",
-    "size": 25,
+    "text": "Бармалей SHOP",
+    "font": "Unbounded",
+    "size": 26,
     "color": "#c0c0c0",
     "align": "center"
   },
