@@ -12,10 +12,10 @@
     "color": "#ffffff"
   },
   "title": {
-    "text": "🍒 Nani Shop 🍒",
-    "font": "Inter",
-    "size": 45,
-    "color": "#ffffff",
+    "text": ".",
+    "font": "Unbounded",
+    "size": 14,
+    "color": "#000000",
     "align": "center"
   },
   "subtitle": {
@@ -29,10 +29,10 @@
   "buttonStyle": {
     "font": "Inter",
     "size": 16,
-    "color": "#ffffff",
-    "background": "#272c3a",
-    "border": "",
-    "radius": 14
+    "color": "#b0b0b0",
+    "background": "#800000",
+    "border": "#ffffff",
+    "radius": 31
   },
   "buttons": [
     {
