@@ -3,8 +3,8 @@
   "page": {
     "background": "#0e0f14",
     "background2": "",
-    "image": "bg-a4a9e2f08f8a.webp",
-    "overlay": 30,
+    "image": "",
+    "overlay": 25,
     "valign": "center"
   },
   "modal": {
@@ -31,7 +31,7 @@
     "size": 16,
     "color": "#ffffff",
     "background": "#272c3a",
-    "border": "",
+    "border": "#ffffff",
     "radius": 40
   },
   "buttons": [
