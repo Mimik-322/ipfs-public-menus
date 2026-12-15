@@ -2,7 +2,10 @@
   "version": 1,
   "page": {
     "background": "#0e0f14",
-    "background2": ""
+    "background2": "",
+    "image": "",
+    "overlay": 30,
+    "valign": "center"
   },
   "modal": {
     "background": "#171a23",
@@ -10,25 +13,25 @@
   },
   "title": {
     "text": "ДОБРО ПОЖАЛОВАТЬ В МАГАЗИН КАЧЕСТВА",
-    "font": "Inter",
-    "size": 30,
+    "font": "Montserrat",
+    "size": 25,
     "color": "#ffffff",
     "align": "center"
   },
   "subtitle": {
     "enabled": true,
     "text": "СОХРАНИТЕ НАШ САЙТ ЧТОБЫ НИКОГДА НЕ ПОТЕРЯТЬ КОНТАКТЫ МАГАЗИНА И НЕ ОПЛАТИТЬ МОШЕННИКАМ",
-    "font": "Inter",
-    "size": 16,
-    "color": "#aab0bf",
+    "font": "Roboto",
+    "size": 15,
+    "color": "#ffffff",
     "align": "center"
   },
   "buttonStyle": {
     "font": "Inter",
     "size": 16,
-    "color": "#ffffff",
-    "background": "#272c3a",
-    "border": "",
+    "color": "#000000",
+    "background": "#d99d13",
+    "border": "#ffffff",
     "radius": 14
   },
   "buttons": [
