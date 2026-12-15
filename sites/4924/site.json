@@ -5,7 +5,7 @@
     "background2": "",
     "image": "bg-8b48721d4bf9.webp",
     "overlay": 30,
-    "valign": "center"
+    "valign": "bottom"
   },
   "modal": {
     "background": "#171a23",
@@ -14,7 +14,7 @@
   "title": {
     "text": "Приглашаем всех желающих в нашу дружную команду !",
     "font": "Inter",
-    "size": 30,
+    "size": 23,
     "color": "#ffffff",
     "align": "center"
   },
@@ -27,12 +27,12 @@
     "align": "center"
   },
   "buttonStyle": {
-    "font": "Inter",
+    "font": "Rubik",
     "size": 16,
-    "color": "#ffffff",
-    "background": "#272c3a",
-    "border": "",
-    "radius": 14
+    "color": "#000000",
+    "background": "#ffffff",
+    "border": "#000000",
+    "radius": 40
   },
   "buttons": [
     {
