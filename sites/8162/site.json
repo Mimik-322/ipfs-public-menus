@@ -4,7 +4,7 @@
     "background": "#0e0f14",
     "background2": "",
     "image": "bg-c064d0b209f7.webp",
-    "overlay": 70,
+    "overlay": 20,
     "valign": "bottom"
   },
   "modal": {
@@ -12,10 +12,10 @@
     "color": "#800000"
   },
   "title": {
-    "text": "Лучший стафф в вашем городе",
+    "text": ".",
     "font": "Unbounded",
-    "size": 20,
-    "color": "#ffffff",
+    "size": 14,
+    "color": "#000000",
     "align": "center"
   },
   "subtitle": {
