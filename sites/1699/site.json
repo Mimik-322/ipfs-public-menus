@@ -4,7 +4,7 @@
     "background": "#0e0f14",
     "background2": "",
     "image": "bg-c064d0b209f7.webp",
-    "overlay": 30,
+    "overlay": 20,
     "valign": "top"
   },
   "modal": {
@@ -12,10 +12,10 @@
     "color": "#ffffff"
   },
   "title": {
-    "text": "Лучший стафф в вашем городе",
-    "font": "Inter",
-    "size": 56,
-    "color": "#ffffff",
+    "text": ".",
+    "font": "Unbounded",
+    "size": 14,
+    "color": "#000000",
     "align": "center"
   },
   "subtitle": {
@@ -28,11 +28,11 @@
   },
   "buttonStyle": {
     "font": "Inter",
-    "size": 19,
-    "color": "#fff",
-    "background": "#808080",
+    "size": 16,
+    "color": "#b0b0b0",
+    "background": "#800000",
     "border": "#ffffff",
-    "radius": 16
+    "radius": 30
   },
   "buttons": [
     {
