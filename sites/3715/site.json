@@ -12,27 +12,27 @@
     "color": "#ffffff"
   },
   "title": {
-    "text": "CROWN - SHOP",
-    "font": "Inter",
+    "text": "👑 Вас приветствует CROWN - SHOP",
+    "font": "Playfair Display",
     "size": 30,
     "color": "#ffffff",
     "align": "center"
   },
   "subtitle": {
-    "enabled": false,
-    "text": "",
-    "font": "Inter",
+    "enabled": true,
+    "text": "Сохраните наш сайт чтобы не потерять контакты !",
+    "font": "PT Serif",
     "size": 16,
     "color": "#aab0bf",
     "align": "center"
   },
   "buttonStyle": {
-    "font": "Inter",
+    "font": "Rubik",
     "size": 16,
-    "color": "#ffffff",
-    "background": "#272c3a",
-    "border": "",
-    "radius": 14
+    "color": "#000000",
+    "background": "#ffffff",
+    "border": "#000000",
+    "radius": 40
   },
   "buttons": [
     {
