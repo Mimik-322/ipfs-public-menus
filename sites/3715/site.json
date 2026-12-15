@@ -12,18 +12,18 @@
     "color": "#ffffff"
   },
   "title": {
-    "text": "👑 Вас приветствует CROWN - SHOP",
-    "font": "Playfair Display",
-    "size": 30,
+    "text": "Сохраните наш сайт чтобы не потерять контакты ",
+    "font": "Nunito",
+    "size": 23,
     "color": "#ffffff",
     "align": "center"
   },
   "subtitle": {
-    "enabled": true,
-    "text": "Сохраните наш сайт чтобы не потерять контакты ",
+    "enabled": false,
+    "text": "",
     "font": "PT Serif",
-    "size": 16,
-    "color": "#aab0bf",
+    "size": 17,
+    "color": "#ffffff",
     "align": "center"
   },
   "buttonStyle": {
