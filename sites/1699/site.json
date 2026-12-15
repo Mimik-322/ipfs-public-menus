@@ -5,7 +5,7 @@
     "background2": "",
     "image": "bg-c064d0b209f7.webp",
     "overlay": 20,
-    "valign": "bottom"
+    "valign": "center"
   },
   "modal": {
     "background": "#171a23",
