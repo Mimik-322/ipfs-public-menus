@@ -2,7 +2,10 @@
   "version": 1,
   "page": {
     "background": "#0e0f14",
-    "background2": ""
+    "background2": "",
+    "image": "",
+    "overlay": 30,
+    "valign": "center"
   },
   "modal": {
     "background": "#171a23",
@@ -42,7 +45,7 @@
       "id": "dgcqgp8f71k",
       "type": "link",
       "label": "БОТ",
-      "url": "https://nzt.pics/3varH6"
+      "url": "https://nzt.pics/puSWNp"
     },
     {
       "id": "w4e9s0lgxkz",
