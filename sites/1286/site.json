@@ -12,7 +12,7 @@
     "color": "#343434"
   },
   "title": {
-    "text": "БАРМАЛЕЙ ШОП",
+    "text": "Бармалей SHOP1",
     "font": "Unbounded",
     "size": 26,
     "color": "#c0c0c0",
@@ -36,55 +36,55 @@
   },
   "buttons": [
     {
-      "id": "livivf5k5en",
+      "id": "bm24-pilot-test",
       "type": "modal",
       "label": "КОНТАКТЫ МСК/СПБ",
       "title": "",
       "buttons": [
         {
-          "id": "vupsqrm663q",
+          "id": "t1qtm95cwmn",
           "type": "link",
           "label": "ОПЕРАТОР МСК/СПБ",
           "url": "https://t.me/Barm_BRMMSK"
         },
         {
-          "id": "3di72jvs6wf",
+          "id": "9xhxxk51xno",
           "type": "link",
           "label": "ОПТОВЫЕ ПРОДАЖИ МСК/СПБ",
           "url": "https://t.me/Barm_BRMMSK"
         },
         {
-          "id": "ht65sezw7in",
+          "id": "c1jn3ttkygu",
           "type": "link",
           "label": "ТЕХ.ПОДДЕРЖКА МСК/СПБ",
           "url": "https://t.me/Aybolit_6996"
         },
         {
-          "id": "2w57zvmh7w2",
+          "id": "n7pb47ctzsz",
           "type": "link",
           "label": "БОТ 1 (ОПЛАТА НА КАРТУ/СБП)",
           "url": "https://t.me/gloriya1_bot"
         },
         {
-          "id": "g72ge6rn8ia",
+          "id": "7887qqth0ig",
           "type": "link",
           "label": "БОТ 2 (ОПЛАТА НА КАРТУ/СБП)",
           "url": "https://t.me/Barma3good_bot"
         },
         {
-          "id": "gfh1ukutb2w",
+          "id": "13ozkyil1c3",
           "type": "link",
           "label": "НАШИ АКЦИИ МСК/СПБ",
           "url": "https://telegra.ph/Akcii-Barmalej-07-01"
         },
         {
-          "id": "exdbr8jebst",
+          "id": "3maas1h32j5",
           "type": "link",
           "label": "ОПЕРАТОР ELEMENT",
           "url": "https://matrix.to/#/@barma_barmaley:matrix.org"
         },
         {
-          "id": "kviy2tydcq5",
+          "id": "4qemmrr436r",
           "type": "link",
           "label": "ТЕХПОДДЕРЖКА ELEMENT",
           "url": "https://matrix.to/#/@aibolit_msk:matrix.org"
@@ -92,13 +92,13 @@
       ]
     },
     {
-      "id": "g6yuapplk43",
+      "id": "kpowskqr1fv",
       "type": "link",
       "label": "РАБОТА МСК/СПБ",
       "url": "https://t.me/u3ton"
     },
     {
-      "id": "53vu6zlplok",
+      "id": "cl4lnmda5kv",
       "type": "link",
       "label": "РАБОТА ЛИСТОВКИ МСК/СПБ",
       "url": "https://t.me/cupkeys"

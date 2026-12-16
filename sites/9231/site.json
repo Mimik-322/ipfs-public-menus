@@ -12,7 +12,7 @@
     "color": "#343434"
   },
   "title": {
-    "text": "Бармалей SHOP",
+    "text": "Бармалей SHOP1",
     "font": "Unbounded",
     "size": 26,
     "color": "#c0c0c0",
@@ -36,72 +36,72 @@
   },
   "buttons": [
     {
-      "id": "cel2n3111hc",
+      "id": "bm24-pilot-test",
       "type": "modal",
       "label": "КОНТАКТЫ МСК/СПБ",
       "title": "",
       "buttons": [
         {
-          "id": "gz2bci6yclt",
+          "id": "t1qtm95cwmn",
           "type": "link",
           "label": "ОПЕРАТОР МСК/СПБ",
           "url": "https://t.me/Barm_BRMMSK"
         },
         {
-          "id": "x7mj0u7ofpd",
+          "id": "9xhxxk51xno",
           "type": "link",
           "label": "ОПТОВЫЕ ПРОДАЖИ МСК/СПБ",
           "url": "https://t.me/Barm_BRMMSK"
         },
         {
-          "id": "0cnx1lyvie5",
+          "id": "c1jn3ttkygu",
           "type": "link",
           "label": "ТЕХ.ПОДДЕРЖКА МСК/СПБ",
           "url": "https://t.me/Aybolit_6996"
         },
         {
-          "id": "dksibhetm4v",
+          "id": "n7pb47ctzsz",
           "type": "link",
           "label": "БОТ 1 (ОПЛАТА НА КАРТУ/СБП)",
           "url": "https://t.me/gloriya1_bot"
         },
         {
-          "id": "pfgwuzf0qq5",
+          "id": "7887qqth0ig",
           "type": "link",
           "label": "БОТ 2 (ОПЛАТА НА КАРТУ/СБП)",
           "url": "https://t.me/Barma3good_bot"
         },
         {
-          "id": "imaq0pdmvy4",
+          "id": "13ozkyil1c3",
+          "type": "link",
+          "label": "НАШИ АКЦИИ МСК/СПБ",
+          "url": "https://telegra.ph/Akcii-Barmalej-07-01"
+        },
+        {
+          "id": "3maas1h32j5",
           "type": "link",
           "label": "ОПЕРАТОР ELEMENT",
           "url": "https://matrix.to/#/@barma_barmaley:matrix.org"
         },
         {
-          "id": "eo7pofaiz8n",
+          "id": "4qemmrr436r",
           "type": "link",
           "label": "ТЕХПОДДЕРЖКА ELEMENT",
           "url": "https://matrix.to/#/@aibolit_msk:matrix.org"
-        },
-        {
-          "id": "zo8hxcq42k3",
-          "type": "link",
-          "label": "НАШИ АКЦИИ МСК/СПБ",
-          "url": "https://telegra.ph/Akcii-Barmalej-07-01"
         }
       ]
     },
     {
-      "id": "dt5qi9wxmmh",
-      "type": "link",
-      "label": "РАБОТА ЛИСТОВКИ МСК/СПБ",
-      "url": "https://t.me/cupkeys"
-    },
-    {
-      "id": "bnklmvd00de",
+      "id": "kpowskqr1fv",
       "type": "link",
       "label": "РАБОТА МСК/СПБ",
       "url": "https://t.me/u3ton"
+    },
+    {
+      "id": "cl4lnmda5kv",
+      "type": "link",
+      "label": "РАБОТА ЛИСТОВКИ МСК/СПБ",
+      "url": "https://t.me/cupkeys"
     }
   ],
   "footer": {
