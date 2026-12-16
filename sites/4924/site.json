@@ -4,8 +4,8 @@
     "background": "#0e0f14",
     "background2": "",
     "image": "bg-d2d56ecf924d.webp",
-    "overlay": 30,
-    "valign": "bottom"
+    "overlay": 55,
+    "valign": "center"
   },
   "modal": {
     "background": "#171a23",
