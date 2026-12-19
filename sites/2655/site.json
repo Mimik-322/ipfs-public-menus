@@ -3,8 +3,8 @@
   "page": {
     "background": "#0e0f14",
     "background2": "",
-    "image": "",
-    "overlay": 30,
+    "image": "bg-c064d0b209f7.webp",
+    "overlay": 20,
     "valign": "center"
   },
   "modal": {
@@ -12,10 +12,10 @@
     "color": "#ffffff"
   },
   "title": {
-    "text": "",
-    "font": "Inter",
-    "size": 30,
-    "color": "#ffffff",
+    "text": ".",
+    "font": "Unbounded",
+    "size": 14,
+    "color": "#000000",
     "align": "center"
   },
   "subtitle": {
@@ -29,12 +29,61 @@
   "buttonStyle": {
     "font": "Inter",
     "size": 16,
-    "color": "#ffffff",
-    "background": "#272c3a",
-    "border": "",
-    "radius": 14
+    "color": "#b0b0b0",
+    "background": "#800000",
+    "border": "#ffffff",
+    "radius": 30
   },
-  "buttons": [],
+  "buttons": [
+    {
+      "id": "d5ye180aff1",
+      "type": "link",
+      "label": "БОТ 1 ",
+      "url": "https://t.me/sgkmklk_bot"
+    },
+    {
+      "id": "95u3qoc573f",
+      "type": "link",
+      "label": "БОТ 2",
+      "url": "https://t.me/vishnyanani"
+    },
+    {
+      "id": "8iyf16me5yj",
+      "type": "link",
+      "label": "ОПЕРАТОР",
+      "url": "https://t.me/Sergg00111"
+    },
+    {
+      "id": "y6223pnjfwv",
+      "type": "link",
+      "label": "ТЕХПОДДЕРЖКА",
+      "url": "https://t.me/m/2lluIpN-ODdi"
+    },
+    {
+      "id": "h2nrjc8vou1",
+      "type": "link",
+      "label": "ТРУДОУСТРОЙСТВО",
+      "url": "https://telegram.me/betarangs"
+    },
+    {
+      "id": "znzsj10nhbz",
+      "type": "link",
+      "label": "РАБОТА ЛИСТОВЩИКОМ",
+      "url": "https://telegram.me/betarangs"
+    },
+    {
+      "id": "5nmw2sm171x",
+      "type": "link",
+      "label": "ELEMENT ПРОДАЖ",
+      "url": "https://matrix.to/#/@vrn_operator_vishnya:matrix.org"
+    },
+    {
+      "id": "spehgd5wqk9",
+      "type": "link",
+      "label": "ELEMENT ТЕХ.ПОДДЕРЖКИ",
+      "url": "https://matrix.to/#/@vrn_help:matrix.org"
+    }
+  ],
   "footer": {
     "enabled": false,
     "text": "",
