@@ -1,10 +1,10 @@
 {
   "version": 1,
   "page": {
-    "background": "#ffffff",
+    "background": "#0e0f14",
     "background2": "",
     "image": "bg-3574af064726.webp",
-    "overlay": 30,
+    "overlay": 25,
     "valign": "bottom"
   },
   "modal": {
@@ -30,135 +30,141 @@
     "font": "Inter",
     "size": 16,
     "color": "#000000",
-    "background": "#d89518",
+    "background": "#d99f09",
     "border": "#ffffff",
     "radius": 14
   },
   "buttons": [
     {
-      "id": "7rl72lky9xh",
+      "id": "qpqh2jbqjbp",
       "type": "modal",
       "label": "Контакты МСК",
       "title": "",
       "buttons": [
         {
-          "id": "23pnpo59kdw",
+          "id": "tcej82j3uhk",
           "type": "link",
           "label": "Оператор МСК",
           "url": "https://telegram.me/topM_MBro137"
         },
         {
-          "id": "0w9t14m4w7d",
+          "id": "gh5de577naz",
           "type": "link",
           "label": "Тех. Поддержка",
           "url": "https://telegram.me/Myr_supp11"
         },
         {
-          "id": "x937einscdg",
+          "id": "e5c4yfbetqx",
           "type": "link",
           "label": "Бот-1",
           "url": "https://t.me/MaksWIN827_bot"
         },
         {
-          "id": "p375lu8rhv7",
+          "id": "5gvwpfdyz5d",
           "type": "link",
           "label": "Бот-2",
           "url": "https://t.me/Marcus_wew_Bot"
         },
         {
-          "id": "p0nac6bnssx",
+          "id": "v5pn6rtd4u0",
           "type": "link",
           "label": "Бот-3",
           "url": "https://t.me/New7099666bot_bot"
         },
         {
-          "id": "vacgeila14i",
+          "id": "9sawu18lavm",
           "type": "link",
-          "label": "Трудоустройство",
+          "label": "Трудоустройство ",
           "url": "https://24-wrk.vip/"
         },
         {
-          "id": "z6shrz1njzr",
+          "id": "5tdd9hzth45",
           "type": "link",
-          "label": "Работа Листовщиком",
+          "label": "Работа листовщиком",
           "url": "https://telegram.me/murshop"
         },
         {
-          "id": "6cx84b2dwei",
+          "id": "9eficjokp5i",
           "type": "link",
           "label": "Оператор Продаж Element",
           "url": "https://matrix.to/#/@murshopoperator:matrix.org"
         },
         {
-          "id": "kwz1xulv852",
+          "id": "hx2i5tj9vio",
           "type": "link",
           "label": "Тех. Поддержка Element",
           "url": "https://matrix.to/#/@supp_bro:matrix.org"
+        },
+        {
+          "id": "0pz8vboc2ke",
+          "type": "link",
+          "label": "Акции Магазина ",
+          "url": "https://telegra.ph/Akcii-MSK-11-27"
         }
       ]
     },
     {
-      "id": "prqkgef5msp",
+      "id": "lbxzs7mgxbj",
       "type": "modal",
       "label": "Контакты СПБ",
       "title": "",
       "buttons": [
         {
-          "id": "2r29ecegxue",
+          "id": "jd0z9v8wvmo",
           "type": "link",
           "label": "Оператор СПБ ",
-          "url": "https://t.me/Mur222_123"
+          "url": "https://t.me/MM_SPB69"
         },
         {
-          "id": "ov3i4bm2zbn",
+          "id": "vfhh2jv7a9u",
           "type": "link",
           "label": "Тех. Поддержка",
           "url": "https://t.me/M_M_SupSPB"
         },
         {
-          "id": "n3lk39sp0ej",
+          "id": "a75p5xfqm6x",
           "type": "link",
           "label": "Бот 1 ",
           "url": "https://t.me/ekvmdapJW123_bot"
         },
         {
-          "id": "qqw24mzv1gy",
+          "id": "pdpzuep6ikf",
           "type": "link",
           "label": "Бот 2",
           "url": "https://t.me/mur_2765324234352_BOT"
         },
         {
-          "id": "iaa4p1gd348",
+          "id": "te9eta18vjv",
           "type": "link",
           "label": "Бот 3 ",
           "url": "https://t.me/mur_234234243_BOT"
         },
         {
-          "id": "jyrevn0c43e",
+          "id": "bx6kxa1kcjd",
           "type": "link",
           "label": "Работа",
           "url": "https://24-wrk.vip/"
         },
         {
-          "id": "ncsp28tl54g",
+          "id": "6j2c9sb9wt0",
           "type": "link",
           "label": "Листовщики",
           "url": "https://telegram.me/murshop"
         },
         {
-          "id": "w5y20nvv689",
+          "id": "7yo4h0xr4qs",
           "type": "link",
           "label": "Оператор Продаж Element",
           "url": "https://matrix.to/#/@murspb:matrix.org"
         },
         {
-          "id": "jgudnuod74o",
+          "id": "wbcmb8ikgof",
           "type": "link",
           "label": "Оператор Тех поддержки Element",
           "url": "https://matrix.to/#/@supp_spb:matrix.org"
         },
         {
-          "id": "lsdk4vwv85p",
+          "id": "zvfupn921px",
           "type": "link",
           "label": "Акции Магазина",
           "url": "https://telegra.ph/-04-03-3671"
